@@ -6065,5 +6065,42 @@
             "Read Without Wallet",
             "Market Request"
         ]
+    },
+    {
+        "id": "polytrxr",
+        "name": "PolyTRXR",
+        "slug": "polytrxr",
+        "shortDescription": "Read-only research terminal for Polymarket US: personal trade history, crypto markets and holdout-tested price patterns.",
+        "description": "PolyTRXR is a read-only research and analytics terminal for Polymarket US. A user can connect a verified Polymarket US account with its API Key ID and Secret Key to review their own activity, positions, settlement results and price bands, with the standard allowance covering the latest 1,000 unique trade records. Its research tools use shared public market data: Crypto Markets covers BTC, ETH, SOL and XRP windows, strike ladders and resolved-market calibration, and Pattern Lab tests price bands and timing patterns on later holdout data with sample-size and uncertainty context. It does not place orders, withdraw funds or hold money. The site states it is independent and not affiliated with Polymarket, and the footer names Day One Enterprise LLC.",
+        "category": "Analysis Tools",
+        "url": "https://polytrxr.com",
+        "xUrl": "https://polytrxr.com",
+        "tags": [
+            "Polymarket US",
+            "Analytics",
+            "Research",
+            "Backtesting",
+            "Crypto"
+        ],
+        "isPromoted": false,
+        "pricing": "Paid",
+        "pricingDetails": "One membership, PolyTracker Pro: $10 for the first month, then $20/month, billed by Stripe and renewing automatically until cancelled. Cancellation is by email to support. A fictional demo can be explored without an exchange connection; no free tier is listed.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-13",
+        "lastVerified": "2026-12-13",
+        "supportedMarkets": [
+            "Polymarket US"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Personal Trade History",
+            "Crypto Market Research",
+            "Pattern Lab Holdout Tests",
+            "Price-Band Analysis",
+            "Read-Only Account Connection"
+        ]
     }
 ]
