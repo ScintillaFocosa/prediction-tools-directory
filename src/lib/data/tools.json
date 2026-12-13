@@ -6011,5 +6011,59 @@
             "Resolution rule diffs"
         ],
         "isPromoted": false
+    },
+    {
+        "id": "science-markets",
+        "name": "Science Markets",
+        "slug": "science-markets",
+        "shortDescription": "Binary markets on named scientific hypotheses, priced by Raydium pools on Solana.",
+        "description": "Science Markets runs binary markets on named scientific claims: the Riemann hypothesis, P vs NP, the Navier-Stokes regularity problem, the liquid-liquid critical point of water, and around a dozen others. Each market is a Yes/No token pair backed by USDC, priced by a Raydium AMM pool rather than an order book. A market hashes its settlement rule on-chain when it is created, and a weekly estimate written by three models sits beside the pool price with the evidence each one read. Every market page is readable without a wallet, with the pool price history charted from sampled reads.",
+        "category": "Platforms",
+        "url": "https://science.markets/markets",
+        "xUrl": "https://x.com/_ScienceMarkets",
+        "tags": [
+            "Prediction Market",
+            "Science",
+            "Solana",
+            "On-chain",
+            "AMM",
+            "DeSci"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Reading every market is free. Protocol fees are charged on token creation rather than on swaps: the recorded operator default is 1% to mint a complete Yes/No pair and 2% on redemption, so a mint-then-merge round trip on 100 pairs costs 3 USDC excluding Solana network costs. A Raydium swap carries its own pool trade fee and creator fee, both fixed when the pool is created. There is no listing fee and no subscription. Source: science.markets/fees, checked 2026-12-07.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-07",
+        "lastVerified": "2026-12-13",
+        "blockchain": [
+            "Solana"
+        ],
+        "supportedMarkets": [
+            "Science Markets"
+        ],
+        "eligibility": "Trading is blocked from the United States and, per the site's own notice, 'other restricted countries'. The disclosure names the US plus Cuba, Iran, North Korea and Syria explicitly and does not enumerate the rest, so the full list is only discoverable by attempting to trade. Reading every market page needs no account and no wallet. Source: science.markets/legal and the sitewide banner, checked 2026-12-07.",
+        "apiAccess": "Yes, read-only and public. https://science.markets/api/ documents a JSON API under /api/v1/ with no key or signup: the market catalog, one market with its frozen claim and resolution criteria, panel rounds, recorded Raydium spot price observations, evidence and a research feed, plus stats. An MCP server at /mcp exposes list_markets, get_market, get_prices, get_rounds and get_updates. There is no write or trading endpoint. Checked 2026-12-13.",
+        "goodFor": [
+            "Reading a priced probability on a named scientific claim rather than a news event",
+            "Watching how three models weigh the same evidence week by week, with each model's stated falsifier",
+            "Trading a scientific claim on-chain where the settlement rule is hashed at creation, if you are outside the restricted regions"
+        ],
+        "notGoodFor": [
+            "Anyone in the US or the other restricted countries, where trading is blocked",
+            "Order sizes that need depth: a new pool starts with only the liquidity put into it, so a small order moves the price",
+            "Claims that may never resolve: some of these hypotheses could stay open indefinitely, which is a different settlement risk from a match that ends on Sunday"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Binary Markets",
+            "AMM Pools",
+            "Weekly AI Estimate",
+            "On-chain Settlement Hash",
+            "Read Without Wallet",
+            "Market Request"
+        ]
     }
 ]
