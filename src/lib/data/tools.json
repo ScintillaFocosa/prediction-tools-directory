@@ -5971,5 +5971,45 @@
             "Outrights",
             "Tradeable Positions"
         ]
+    },
+    {
+        "id": "probping",
+        "name": "ProbPing",
+        "slug": "probping",
+        "shortDescription": "Polymarket and Kalshi price alerts with a live $5k+ Polymarket whale tape and fee calculator.",
+        "description": "Read-only monitoring and real-time price/probability-move alerts for Polymarket and Kalshi via Telegram, Discord, and email. Includes a live $5,000+ Polymarket whale tape, an exact Kalshi quadratic taker-fee and cross-venue spread calculator, and verbatim contract resolution-rule diffs.",
+        "category": "Market Intelligence",
+        "url": "https://probping.com/",
+        "xUrl": "https://x.com/ProbPing",
+        "xHandle": "@ProbPing",
+        "websiteName": "ProbPing",
+        "tags": [
+            "Alerts",
+            "Whale Tracking",
+            "Market Data",
+            "Arbitrage"
+        ],
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier (3 custom alerts + permanently free read-only Discord bot) and paid Pro/Sharp plans at https://probping.com/pricing/.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-11",
+        "lastVerified": "2026-12-11",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web",
+            "Telegram",
+            "Discord"
+        ],
+        "features": [
+            "Price and move alerts",
+            "Polymarket whale tape",
+            "Fee calculator",
+            "Resolution rule diffs"
+        ],
+        "isPromoted": false
     }
 ]
