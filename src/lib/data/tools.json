@@ -6102,5 +6102,48 @@
             "Price-Band Analysis",
             "Read-Only Account Connection"
         ]
+    },
+    {
+        "id": "precision-algorithms",
+        "name": "Precision Algorithms",
+        "slug": "precision-algorithms",
+        "shortDescription": "Read-only research that compares Kalshi and Polymarket prices with model probabilities, with an API and MCP server.",
+        "description": "Precision Algorithms is an independent, read-only research service for selected Kalshi and Polymarket markets. Each market card compares the venue price with a Precision model probability, or a labelled sportsbook consensus marked Books, shows the gap in percentage points and names a value side when the gap is at least 3 points; otherwise it reads Hold. Cards link the contract's resolution rules and the source of each reading. A REST Data API and a read-only MCP server expose the same markets, model reads and recorded history to scripts and AI agents. It does not execute orders, hold funds or claim any venue affiliation.",
+        "category": "Analysis Tools",
+        "url": "https://markets.precisionalgorithms.com",
+        "xUrl": "https://x.com/precisionalgo",
+        "tags": [
+            "Kalshi",
+            "Polymarket",
+            "Probability",
+            "Research",
+            "API",
+            "MCP"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free: 10 markets at a time, no account needed. Precision+: $29.99/month or $299/year with a 7-day free trial (no card), unlocking every covered market, Top Edges, alerts, track record and API/MCP at 60 requests/hour. A Quant Research Desk tier adds 600 requests/hour, recorded history and the settled archive; its price isn't listed on the pricing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-14",
+        "lastVerified": "2026-12-14",
+        "supportedMarkets": [
+            "Kalshi",
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "API",
+            "MCP"
+        ],
+        "apiAccess": "Read-only REST Data API (v1.2.0, base https://markets.precisionalgorithms.com/api/v1) and an MCP server. A keyless public endpoint returns up to 5 active markets; full access needs a paid plan and a key from Settings → API/MCP (60 req/hr on Precision+, 600 req/hr on Quant). Never places orders. Source: /developers/api, checked 2026-12-14.",
+        "features": [
+            "Model vs. Market Probability Gap",
+            "Resolution Rule Checks",
+            "Cross-Venue Twins and Spreads",
+            "Custom Alerts",
+            "Track Record Ledger",
+            "REST API and MCP Server"
+        ]
     }
 ]
