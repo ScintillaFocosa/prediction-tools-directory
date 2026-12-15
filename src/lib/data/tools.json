@@ -6154,7 +6154,7 @@
         "description": "ProbScout is a read-only prediction market research workspace for Polymarket and Kalshi. It compares independent GPT and Claude probability estimates with market prices, contract resolution rules and available evidence, subject to plan and source availability. Users can browse a limited market catalog and study public Polymarket wallet activity and virtual paper copying; the service does not execute real trades or hold funds.",
         "category": "Analysis Tools",
         "url": "https://probscout.com/",
-        "xUrl": "https://probscout.com/",
+        "xUrl": "https://x.com/ProbScout",
         "tags": [
             "AI Research",
             "Polymarket",
