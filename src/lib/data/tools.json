@@ -6145,5 +6145,61 @@
             "Track Record Ledger",
             "REST API and MCP Server"
         ]
+    },
+    {
+        "id": "probscout",
+        "name": "ProbScout",
+        "slug": "probscout",
+        "shortDescription": "AI prediction market analyzer for Polymarket and Kalshi with independent GPT and Claude research.",
+        "description": "ProbScout is a read-only prediction market research workspace for Polymarket and Kalshi. It compares independent GPT and Claude probability estimates with market prices, contract resolution rules and available evidence, subject to plan and source availability. Users can browse a limited market catalog and study public Polymarket wallet activity and virtual paper copying; the service does not execute real trades or hold funds.",
+        "category": "Analysis Tools",
+        "url": "https://probscout.com/",
+        "xUrl": "https://probscout.com/",
+        "tags": [
+            "AI Research",
+            "Polymarket",
+            "Kalshi",
+            "Probability",
+            "Trader Analytics"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Limited public catalog and forecast statistics are free. Full AI reports and new research require an eligible paid plan; current prices are shown in the pricing screen and checkout. Public pricing information: https://probscout.com/en/pricing.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Independent GPT and Claude Estimates",
+            "Contract Resolution Research",
+            "Source and Evidence Review",
+            "Public Wallet Analytics",
+            "Virtual Paper Copy"
+        ],
+        "goodFor": [
+            "Comparing independent AI assessments of event contracts",
+            "Researching contract rules and evidence"
+        ],
+        "notGoodFor": [
+            "Real trade execution",
+            "Users seeking unrestricted free AI research"
+        ],
+        "links": [
+            {
+                "label": "Pricing information",
+                "url": "https://probscout.com/en/pricing"
+            },
+            {
+                "label": "Research guides",
+                "url": "https://probscout.com/en/blog"
+            }
+        ]
     }
 ]
