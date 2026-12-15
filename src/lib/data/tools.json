@@ -6201,5 +6201,484 @@
                 "url": "https://probscout.com/en/blog"
             }
         ]
+    },
+    {
+        "id": "polymarket-analytics",
+        "name": "Polymarket Analytics",
+        "slug": "polymarket-analytics",
+        "shortDescription": "Free data site for Polymarket: trader leaderboards, whale and insider-sized trades, historical prices, open interest and volume.",
+        "description": "Polymarket Analytics is a data and analytics site for Polymarket. It tracks whale wallets and insider-sized trades, ranks traders by profit and loss, shows historical price data for any market, and reports open interest and volume across events. Free accounts get the full market analytics and trader leaderboards with a limit of 7 favourites per type (markets, traders, tags, creators); the Premium plan lifts the limits and adds saved views, priority data refresh and portfolio tracking. The X account bio says it is supported by Polymarket.",
+        "category": "Market Intelligence",
+        "url": "https://polymarketanalytics.com",
+        "xUrl": "https://x.com/poly_data",
+        "tags": [
+            "Polymarket",
+            "Analytics",
+            "Whale Tracking",
+            "Leaderboard",
+            "Trader Analytics",
+            "Historical Data"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free: $0 forever, 7 favourite markets, traders, tags and creators, full market analytics and trader leaderboards. Premium: $20/month (yearly billing is offered with a 37% saving) for 1000+ favourites, 1000+ saved views, priority data refresh, advanced portfolio tracking and early access. An Elite lifetime tier (1 ETH, one-time) is listed as Coming Soon. Source: polymarketanalytics.com/pricing, checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Trader Leaderboards by P&L",
+            "Whale and Insider-Sized Trade Tracking",
+            "Historical Price Data",
+            "Open Interest and Volume",
+            "Favourites and Saved Views",
+            "Portfolio Tracking (Premium)"
+        ]
+    },
+    {
+        "id": "novig",
+        "name": "Novig",
+        "slug": "novig",
+        "shortDescription": "CFTC-regulated peer-to-peer sports prediction market where members trade against each other, not a house.",
+        "description": "Novig is a sports prediction market run as a peer-to-peer exchange. Members trade event contracts against each other rather than against the house, so there is no vig built into prices; makers post orders and takers fill them. Novig says it is a CFTC-regulated Designated Contract Market (designated 16 June 2026) and lists markets across football, basketball, baseball, soccer, hockey, college sports and combat sports, including straight trades, futures and parlays. Trading is available through an iPhone app and the web, and the fee schedule also covers API trading.",
+        "category": "Platforms",
+        "url": "https://novig.com",
+        "xUrl": "https://x.com/Novig",
+        "tags": [
+            "Sports",
+            "Prediction Market",
+            "Exchange",
+            "Peer-to-Peer",
+            "Regulated",
+            "CFTC",
+            "US"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "No subscription and no vig in prices. Fees are charged on trades: makers pay nothing on pre-game straight trades; takers pay 0.03 x P x (1-P) per contract pre-game and 0.06 x P x (1-P) on live and futures straight trades, where P is the contract price; parlay fees are built into the quoted price. Live and futures makers can be eligible for a Maker Credit. Source: Novig Help Center, \"Fees on Novig\", checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Novig"
+        ],
+        "platform": [
+            "Web",
+            "iOS"
+        ],
+        "eligibility": "Traders must be 21 or older and physically located in an eligible US jurisdiction when they trade. Novig says it is available nationwide except Nevada, Arizona, Michigan and Utah, and it checks device location each time the app is opened to trade. Source: Novig Help Center, \"Eligibility & Legality\", checked 2026-12-15.",
+        "features": [
+            "Peer-to-Peer Order Matching",
+            "Maker and Taker Fee Model",
+            "Sports Straights, Futures and Parlays",
+            "CFTC-Regulated Exchange",
+            "iPhone App",
+            "API Trading"
+        ]
+    },
+    {
+        "id": "prophetx",
+        "name": "ProphetX",
+        "slug": "prophetx",
+        "shortDescription": "CFTC-designated sports prediction exchange with an order book and no house position on the other side of trades.",
+        "description": "ProphetX is a sports prediction exchange. Traders see an order book with prices and size, can accept a price or set their own odds for other traders to match, and can build parlays with exchange pricing on each leg. ProphetX describes itself as having no house position. It covers NFL, college football, MLB, soccer, golf, tennis, MMA and boxing, NBA, college basketball, NHL, F1 and NASCAR. The CFTC published an order designating ProphetX as a contract market on 11 June 2026. Apps are listed for iPhone and Android.",
+        "category": "Platforms",
+        "url": "https://www.prophetx.co",
+        "xUrl": "https://x.com/ProphetX",
+        "tags": [
+            "Sports",
+            "Prediction Market",
+            "Exchange",
+            "Order Book",
+            "Regulated",
+            "CFTC",
+            "US"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free to register; the ProphetX site says it is free to trade. Per Market Math (a third-party fee tracker, 8-9 December 2026), ProphetX replaced its 2% commission on net winnings with maker/taker fees on every straight trade from 9 December 2026: 0.025 x P x (1-P) per contract for takers and 0.01 x P x (1-P) for makers. We did not find that schedule on ProphetX's own pages, so confirm current fees on ProphetX.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "ProphetX"
+        ],
+        "platform": [
+            "Web",
+            "iOS",
+            "Android"
+        ],
+        "eligibility": "Adults only (18+ in the app store listings). ProphetX says it is live nationwide in the US and that restrictions and eligibility requirements apply; it does not publish a state list on the pages we checked. Sources: ProphetX App Store and Google Play listings, checked 2026-12-15.",
+        "features": [
+            "Order Book Trading",
+            "Set Your Own Odds",
+            "Parlay Builder",
+            "Live In-Game Markets",
+            "CFTC-Designated Exchange",
+            "iPhone and Android Apps"
+        ]
+    },
+    {
+        "id": "predictit",
+        "name": "PredictIt",
+        "slug": "predictit",
+        "shortDescription": "Long-running real-money prediction market focused on US and world politics, with per-contract limits.",
+        "description": "PredictIt is a real-money prediction market centred on politics: elections, nominations, cabinet moves and other political events. The site pairs the markets with short news write-ups that show the leading contracts. According to its terms, PredictIt operates under a no-action letter from the CFTC Division of Market Oversight rather than being registered with the CFTC, and that letter limits investment in any single contract per participant.",
+        "category": "Platforms",
+        "url": "https://www.predictit.org",
+        "xUrl": "https://x.com/PredictIt",
+        "tags": [
+            "Politics",
+            "Prediction Market",
+            "US",
+            "Elections"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free to sign up. PredictIt charges 10% of profit when shares are sold for more than their purchase price. Credit card deposits carry a 3% fee; bank-transfer and other deposits are free, with the first deposit fee-free up to $1,000, and standard withdrawals from active accounts are free. The terms state a per-participant investment limit of $3,500 per contract. Sources: predictit.org support FAQ \"What are your fees?\" and Terms and Conditions, checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "PredictIt"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Political Event Markets",
+            "Per-Contract Share Prices",
+            "Market News Write-Ups",
+            "Real-Money Trading"
+        ]
+    },
+    {
+        "id": "metaculus",
+        "name": "Metaculus",
+        "slug": "metaculus",
+        "shortDescription": "Online forecasting platform and aggregation engine with community predictions on global questions and a public track record.",
+        "description": "Metaculus is an online forecasting platform and aggregation engine. Forecasters give probabilities or numeric estimates on questions across technology, politics, economics, health and more, and Metaculus shows the community estimate, the number of forecasters and comments on each question. It is a Public Benefit Corporation whose mission is to build epistemic infrastructure for decision making, and it has a Pro Forecasters programme. It is a forecasting platform, not an order-book market, in the same class as Manifold.",
+        "category": "Platforms",
+        "url": "https://www.metaculus.com",
+        "xUrl": "https://x.com/metaculus",
+        "tags": [
+            "Forecasting",
+            "Research",
+            "Community",
+            "Prediction Markets"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "We found no pricing page or paywall for forecasting; questions and community predictions are viewable without payment on the site, so this is listed as Free. Pricing for any business or partner services was not stated on the pages checked (2026-12-15).",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Metaculus"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Community Predictions",
+            "Public Track Records",
+            "Question Forecasting",
+            "Pro Forecasters Programme"
+        ]
+    },
+    {
+        "id": "unusual-predictions",
+        "name": "Unusual Predictions",
+        "slug": "unusual-predictions",
+        "shortDescription": "Unusual Whales product that flags unusual trades, smart money and whale activity on Polymarket.",
+        "description": "Unusual Predictions is the prediction-market product from Unusual Whales. It applies the flow-analysis approach the company uses for options to Polymarket: the largest trades as they happen, the traders with the best records and what they hold, and markets with unusual volume, across politics, economics, sports and world events. Paid plans add alerts for potentially informed trading, complete smart-money tracking and every whale-trade notification.",
+        "category": "Market Intelligence",
+        "url": "https://unusualwhales.com/predictions",
+        "xUrl": "https://x.com/unusual_whales",
+        "tags": [
+            "Polymarket",
+            "Whale Tracking",
+            "Smart Money",
+            "Alerts",
+            "Analytics"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier: daily market summary, limited whale trade alerts and community access. Paid Unusual Predictions plan: $20/month, or $17/month ($204/year) billed annually, for full potential-insider alerts, complete smart-money tracking and every whale-trade notification. Source: unusualwhales.com/pricing/more, checked 2026-12-15. The X link is the parent Unusual Whales account.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Whale Trade Feed",
+            "Smart Money Tracking",
+            "Unusual Volume Detection",
+            "Potential Insider Alerts",
+            "Top Trader Positions"
+        ]
+    },
+    {
+        "id": "xo-market",
+        "name": "XO Market",
+        "slug": "xo-market",
+        "shortDescription": "Permissionless prediction market where anyone can create and trade markets, with AI-agent resolution.",
+        "description": "XO Market lets anyone turn a claim into a market, called a Conviction, by writing the claim and backing a side. XO's AI oracle MODRA drafts the rules and a panel of AI agents votes on whether a market is clear enough to launch and later on how it resolved, with a challenge window and a court of staked human jurors if agents disagree or a result is challenged. XO also offers short-round Bitcoin up-or-down markets, multi-condition Stories, sports and esports markets, daily liquidity rewards and maker rebates paid in USDC. Deposits and withdrawals route through Base.",
+        "category": "Platforms",
+        "url": "https://xo.market",
+        "xUrl": "https://x.com/xomarket",
+        "tags": [
+            "Crypto",
+            "Prediction Market",
+            "User-Created Markets",
+            "AI",
+            "Base",
+            "Binary Markets"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "No subscription. Creating a market costs $1 plus a seed order of at least $10 (your own position, not a fee). Takers pay trading fees; makers get 35% of the taker fee back in USDC on eligible markets and resting orders pay no trading fee. Creators earn 20% of lifetime trading fees on their markets per the XO docs. Source: xo.market FAQ and docs.xo.market, checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "blockchain": [
+            "Base"
+        ],
+        "supportedMarkets": [
+            "XO Market"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "eligibility": "Availability and rewards depend on eligibility and local rules, and creator eligibility and review may apply; XO points to its risk and eligibility policy before trading. Source: xo.market FAQ, checked 2026-12-15.",
+        "apiAccess": "XO publishes order-book and data API documentation covering authentication, order execution and market data. Source: xo.market FAQ (\"Can I trade through an API?\"), checked 2026-12-15.",
+        "features": [
+            "Create Your Own Market",
+            "AI Oracle Resolution (MODRA)",
+            "Human Juror Appeals",
+            "5-Minute Bitcoin Rounds",
+            "Liquidity Rewards and Maker Rebates",
+            "Order-Book API"
+        ]
+    },
+    {
+        "id": "prediction-news",
+        "name": "Prediction News",
+        "slug": "prediction-news",
+        "shortDescription": "News site and weekday daily brief covering prediction market regulation, legal fights, deals and trends.",
+        "description": "Prediction News is a news site for the prediction markets industry covering legal and regulatory developments, market trends, trading strategies and deals. It aggregates coverage from newswires, industry outlets, regulator feeds and forecasting newsletters, clusters stories on the same event, credits the publisher that first reported each one, and adds a one-line \"Why this matters\" summary that it says is generated with AI under source-grounding rules. A weekday Daily Brief newsletter lists what broke overnight, why it matters and upcoming hearings, comment periods and court dates.",
+        "category": "Information & OSINT",
+        "url": "https://predictionnews.com",
+        "xUrl": "https://x.com/PredictionNews_",
+        "tags": [
+            "News",
+            "Regulation",
+            "Newsletter",
+            "Prediction Markets",
+            "Research"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "No price is stated on the site, the Daily Brief page or the About page, and no paywall appeared on the pages checked, so it is listed as Free. Checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Prediction Market News",
+            "Daily Brief Newsletter",
+            "Regulatory and Legal Coverage",
+            "\"Why This Matters\" Summaries",
+            "Upcoming Events Calendar"
+        ]
+    },
+    {
+        "id": "the-oracle-by-polymarket",
+        "name": "The Oracle by Polymarket",
+        "slug": "the-oracle-by-polymarket",
+        "shortDescription": "Polymarket's official newsletter: interviews, market analysis and features viewing world events through prediction markets.",
+        "description": "The Oracle is Polymarket's first news product, a Substack newsletter that combs through markets on Polymarket to surface news insights people may have missed and compares pundit judgement with what traders price. The archive mixes interviews with traders and market specialists, market analysis and ecosystem features. It is first-party content published by Polymarket.",
+        "category": "Information & OSINT",
+        "url": "https://news.polymarket.com",
+        "xUrl": "https://x.com/Polymarket",
+        "tags": [
+            "Newsletter",
+            "Polymarket",
+            "News",
+            "Education",
+            "Research"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "No price is stated on the newsletter pages and no paid tier appeared on the home, About or archive pages checked, so it is listed as Free. Checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Trader Interviews",
+            "Market Analysis",
+            "Ecosystem Features",
+            "Free Newsletter on Substack"
+        ]
+    },
+    {
+        "id": "jon-becker-prediction-market-analysis",
+        "name": "Prediction Market Analysis (Jon-Becker)",
+        "slug": "jon-becker-prediction-market-analysis",
+        "shortDescription": "Open-source framework and large public Polymarket and Kalshi market and trade dataset, with indexers and analysis scripts.",
+        "description": "An open-source Python framework by Jon Becker for collecting and analysing prediction market data, including what the README calls the largest publicly available dataset of Polymarket and Kalshi market and trade data. It provides indexers that collect market metadata and trade history through APIs and the blockchain, Parquet-based storage with resumable progress, and an extensible analysis-script framework that writes figures and statistics as PNG, PDF, CSV and JSON. A pre-collected dataset (about 36 GiB compressed) can be downloaded with make setup. MIT licensed; the project homepage links to related market-microstructure research.",
+        "category": "Analysis Tools",
+        "url": "https://github.com/Jon-Becker/prediction-market-analysis",
+        "xUrl": "https://github.com/Jon-Becker/prediction-market-analysis",
+        "tags": [
+            "Open Source",
+            "Polymarket",
+            "Kalshi",
+            "Historical Data",
+            "Research",
+            "Data"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free and open source under the MIT licence. Source: GitHub repository, checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "API"
+        ],
+        "goodFor": [
+            "Academic and independent research on prediction market data",
+            "Backtesting and statistics on historical Polymarket and Kalshi trades"
+        ],
+        "notGoodFor": [
+            "Live trading or real-time alerts",
+            "Users who do not run Python and command-line tools"
+        ],
+        "features": [
+            "Public Polymarket and Kalshi Dataset",
+            "Market and Trade Indexers",
+            "Parquet Storage",
+            "Analysis Script Framework"
+        ]
+    },
+    {
+        "id": "kalshi-research",
+        "name": "Kalshi Research",
+        "slug": "kalshi-research",
+        "shortDescription": "Kalshi's research arm publishing papers on prediction market calibration, microstructure and accuracy.",
+        "description": "Kalshi Research is the research arm of Kalshi. It says it produces and supports data-driven analysis of how prediction markets work, when they are accurate and what they reveal, and collaborates with academics, analysts and institutions. Focus areas are calibration, market microstructure, prediction accuracy against polls and experts, participant heterogeneity, belief updating and real-world impact. Its publications page lists papers such as calibration studies, a study of who trades prediction markets and analyses of the 2026 US midterms. First-party content from Kalshi.",
+        "category": "Information & OSINT",
+        "url": "https://kalshi.com/research",
+        "xUrl": "https://x.com/KalshiResearch",
+        "tags": [
+            "Research",
+            "Kalshi",
+            "Calibration",
+            "Education",
+            "Data"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "The research pages and publications are readable without payment on the pages checked, so they are listed as Free. Checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Kalshi"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Calibration Studies",
+            "Market Microstructure Research",
+            "Accuracy vs Polls and Experts",
+            "Academic Collaborations"
+        ]
+    },
+    {
+        "id": "nautilustrader",
+        "name": "NautilusTrader",
+        "slug": "nautilustrader",
+        "shortDescription": "Open-source Rust-native trading engine with a Polymarket adapter; a general-purpose engine, not prediction-market-only.",
+        "description": "NautilusTrader is an open-source, multi-asset, multi-venue trading engine with a Rust core, a Python strategy API and a deterministic event-driven design that runs the same model in backtest and live. It is a general-purpose engine, not a prediction market product. Its Polymarket integration is a venue adapter, implemented in Rust and exposed to Python, that provides market data and execution through Polymarket's CLOB API, including order signing, WebSocket handling and support for both CTF and Protocol V2 markets. Builders can use it to backtest and run automated strategies on Polymarket alongside other venues.",
+        "category": "Infrastructure & APIs",
+        "url": "https://nautilustrader.io",
+        "xUrl": "https://x.com/NautilusTrader",
+        "tags": [
+            "Open Source",
+            "Polymarket",
+            "Backtesting",
+            "Execution",
+            "Infrastructure",
+            "SDK",
+            "Trading Engine"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free and open source under the LGPL-3.0 licence (GitHub: nautechsystems/nautilus_trader), checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "API"
+        ],
+        "apiAccess": "Polymarket venue adapter at nautilus_trader.adapters.polymarket (Rust core, Python API) for data and execution via the Polymarket CLOB API. Source: nautilustrader.io/docs/latest/integrations/polymarket/, checked 2026-12-15.",
+        "goodFor": [
+            "Developers who want a backtest-to-live engine that includes Polymarket among other venues",
+            "Quant and systematic trading teams"
+        ],
+        "notGoodFor": [
+            "Users who want a ready-made prediction market app or dashboard",
+            "Non-programmers"
+        ],
+        "features": [
+            "Rust-Native Core with Python API",
+            "Backtest-to-Live Parity",
+            "Polymarket Data and Execution Adapter",
+            "Multi-Venue and Multi-Asset"
+        ]
     }
 ]
