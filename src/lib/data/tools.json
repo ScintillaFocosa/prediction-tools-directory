@@ -6680,5 +6680,39 @@
             "Polymarket Data and Execution Adapter",
             "Multi-Venue and Multi-Asset"
         ]
+    },
+    {
+        "id": "arblense",
+        "name": "ArbLense",
+        "slug": "arblense",
+        "shortDescription": "Live cross-venue arbitrage scanner for Kalshi, Polymarket and Opinion with Telegram route alerts.",
+        "description": "ArbLense scans matched markets on Kalshi, Polymarket and Opinion every 10 seconds and surfaces routes where buying YES on one venue and NO on another costs less than $1. It reads both order books to show available depth, marks routes that stop working, and can push qualifying routes to Telegram. Profit figures are shown before fees and slippage. Users place both orders themselves; ArbLense takes no deposits and needs no wallet connection.",
+        "category": "Analysis Tools",
+        "url": "https://arblense.com",
+        "xUrl": "https://x.com/Arb_Lense",
+        "tags": [
+            "Arbitrage",
+            "Price Comparison",
+            "Polymarket",
+            "Kalshi",
+            "Opinion",
+            "Telegram"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free: 3 routes up to 3.0¢ on the site, 5 with the Telegram bot; PRO $7/week after a 7-day trial, paid in USDT (TRC-20) or TON. Source: arblense.com/pricing, checked 2026-12-15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-15",
+        "lastVerified": "2026-12-15",
+        "supportedMarkets": [
+            "Kalshi",
+            "Polymarket",
+            "Opinion"
+        ],
+        "platform": [
+            "Web",
+            "Telegram"
+        ]
     }
 ]
