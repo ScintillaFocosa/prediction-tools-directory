@@ -3,6 +3,7 @@
     import { BEST_OF_EDITION, CUSTOM_INDEX_EDITION } from '$lib/data/best-of';
     import ToolCard from "$lib/components/ToolCard.svelte";
     import { CATEGORIES, categoryToSlug } from "$lib/data/schema";
+    import { landingPages } from "$lib/data/landing-pages";
 
     let searchQuery = "";
 
@@ -129,6 +130,17 @@
                 <span class="text-neon-green">Σ</span>
                 <span>Best custom index creation tools — {CUSTOM_INDEX_EDITION}</span>
             </a>
+        </div>
+        <div class="pt-1 flex flex-wrap items-center justify-center gap-3">
+            {#each landingPages() as landing}
+                <a
+                    href="/best/{landing.slug}"
+                    class="inline-flex items-center space-x-2 border border-terminal-slate hover:border-neon-green text-gray-400 hover:text-neon-green font-mono text-xs uppercase px-4 py-2 transition-colors"
+                >
+                    <span class="text-neon-green">#</span>
+                    <span>{landing.title} ({landing.tools.length})</span>
+                </a>
+            {/each}
         </div>
     </div>
 

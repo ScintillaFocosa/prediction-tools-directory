@@ -2,6 +2,7 @@ import tools from '$lib/data/tools.json';
 import { categoryToSlug } from '$lib/data/schema';
 import { comparePairs } from '$lib/data/compare';
 import { alternativesPages, alternativesProblems } from '$lib/data/alternatives';
+import { landingPages } from '$lib/data/landing-pages';
 
 export const prerender = true;
 
@@ -37,6 +38,9 @@ export async function GET() {
         '/best/prediction-market-platforms',
         '/best/custom-index-creation-tools'
     ];
+
+    // Data-driven landing pages by market (and later by use case), generated from tools.json.
+    const landingPagePaths = landingPages().map(page => '/best/' + page.slug);
 
     // Alternatives pages are written by hand in alternatives.ts rather than derived from
     // `compareWith`, so this build step is what asserts their subject and alternative slugs
@@ -102,6 +106,11 @@ export async function GET() {
             loc: `${site}${page}`,
             changefreq: 'monthly',
             priority: '0.9'
+        })),
+        ...landingPagePaths.map(page => ({
+            loc: `${site}${page}`,
+            changefreq: 'weekly',
+            priority: '0.8'
         })),
         // Alternatives pages carry the date their facts were checked, so lastmod comes from the
         // page rather than from a tool record.

@@ -4,6 +4,7 @@ import { CATEGORIES, categoryToSlug, type Tool } from '$lib/data/schema';
 import { comparePairs } from '$lib/data/compare';
 import { alternativesPages } from '$lib/data/alternatives';
 import { BEST_OF_EDITION, CUSTOM_INDEX_EDITION } from '$lib/data/best-of';
+import { landingPages } from '$lib/data/landing-pages';
 
 export const prerender = true;
 
@@ -69,6 +70,14 @@ function buildLlmsTxt(): string {
         lines.push('- [' + page.title + '](' + SITE + '/compare/' + page.slug + ')');
     }
     lines.push('');
+    const markets = landingPages().filter((page) => page.config.kind === 'market');
+    if (markets.length > 0) {
+        lines.push('## Tools by market', '');
+        for (const page of markets) {
+            lines.push('- [' + page.title + '](' + page.url + '): ' + page.tools.length + ' active tools. ' + oneLine(page.intro[0]));
+        }
+        lines.push('');
+    }
 
     lines.push('## Tools by category', '');
     for (const category of CATEGORIES) {

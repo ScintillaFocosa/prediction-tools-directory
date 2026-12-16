@@ -23,7 +23,10 @@ const MUST_INCLUDE = [
   '/best/custom-index-creation-tools',
   '/learn/prediction-markets',
   '/compare/predictengine-alternatives',
-  '/compare/predictefy-alternatives'
+  '/compare/predictefy-alternatives',
+  '/best/polymarket-tools',
+  '/best/kalshi-tools',
+  '/best/manifold-tools'
 ];
 
 const errors = [];
