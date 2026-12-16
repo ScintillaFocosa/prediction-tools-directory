@@ -6807,5 +6807,36 @@
             "Python CLI"
         ],
         "apiAccess": "No API. The browser demo reads local CSV files, and Pro is an offline Python CLI."
+    },
+    {
+        "id": "predictscope",
+        "name": "PredictScope",
+        "slug": "predictscope",
+        "shortDescription": "Free dashboard for Polymarket and Kalshi with AI event research, smart-money tracking, a macro calendar and a globe of markets by location.",
+        "description": "PredictScope tracks live odds on Polymarket and Kalshi and adds context for price moves. Its AI event research reviews settlement rules, compares the evidence for each outcome and surfaces related news. A smart-money view follows top Polymarket traders by profit and flags large trades. The macro calendar compares market expectations with forecasts for Fed decisions, inflation and jobs data. An interactive globe shows trending markets by location. Markets can be browsed without an account, and signing in lets users follow events and set probability alerts.",
+        "category": "Market Intelligence",
+        "url": "https://predictscope.app/",
+        "xUrl": "https://x.com/PredictScopeApp",
+        "tags": [
+            "Polymarket",
+            "Kalshi",
+            "Macro",
+            "Wallet Tracking",
+            "Alerts"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-16",
+        "lastVerified": "2026-12-16",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "apiAccess": "No public API listed on predictscope.app (checked 2026-12-16)."
     }
 ]
