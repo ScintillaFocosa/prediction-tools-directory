@@ -339,13 +339,13 @@
     },
     {
         "id": "prediction-hunt",
-        "name": "Prediction Hunt",
+        "name": "Prediction.com",
         "slug": "prediction-hunt",
         "shortDescription": "Compare Odds Across Every Platform.",
-        "description": "Compare prediction market odds across Kalshi, Polymarket, PredictIt, and ProphetX. Live arbitrage alerts and cross-platform price comparison.",
+        "description": "Formerly Prediction Hunt and now part of Genius Sports (NYSE: GENI). Compare prediction market odds across Kalshi, Polymarket, PredictIt, and ProphetX. Live arbitrage alerts and cross-platform price comparison.",
         "category": "Analysis Tools",
-        "url": "https://predictionhunt.com",
-        "xUrl": "https://x.com/PredictionHunt",
+        "url": "https://prediction.com",
+        "xUrl": "https://x.com/predictioncom",
         "tags": [
             "Arbitrage",
             "Aggregator",
@@ -358,7 +358,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi",
@@ -394,9 +394,9 @@
         "pricing": "Free",
         "pricingDetails": "Free intelligence dashboard with AI-powered news analysis.",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -710,9 +710,9 @@
         "name": "Polydata",
         "slug": "polydata",
         "shortDescription": "Advanced analytics dashboard for Polymarket volume, OI, and leaderboards.",
-        "description": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity. NOTE: The domain registration expired in November 2026 — polydata.cc now serves the registrar's renewal page and the HTTPS handshake fails.",
+        "description": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity.",
         "category": "Market Intelligence",
-        "url": "https://www.polydata.cc",
+        "url": "https://www.polydata.org",
         "xUrl": "https://x.com/polydataHQ",
         "tags": [
             "Analytics",
@@ -724,9 +724,9 @@
         "pricing": "Free",
         "pricingDetails": "Free dashboard. Advanced metrics available.",
         "access": "Public",
-        "status": "shut-down",
+        "status": "active",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-11-03",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -831,9 +831,9 @@
         "pricing": "Freemium",
         "pricingDetails": "Free to browse. Premium features for automated copy trading.",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -961,13 +961,13 @@
     },
     {
         "id": "kiyotaka",
-        "name": "Kiyotaka",
+        "name": "OpenMarket",
         "slug": "kiyotaka",
-        "shortDescription": "Advanced Trading Platform.",
-        "description": "Advanced trading platform for professional traders with real-time analytics and automation.",
+        "shortDescription": "Charting and market data platform for stocks, crypto, forex and prediction markets.",
+        "description": "OpenMarket, formerly Kiyotaka, is a charting and market data platform that puts stocks, crypto, futures, options, forex and prediction markets on one live canvas, with AI-assisted tools for building custom indicators.",
         "category": "Market Intelligence",
-        "url": "https://kiyotaka.ai",
-        "xUrl": "https://x.com/kiyotaka_ai",
+        "url": "https://openmarket.xyz",
+        "xUrl": "https://x.com/openmarket_xyz",
         "tags": [
             "AI",
             "Analytics",
@@ -980,7 +980,7 @@
         "access": "Waitlist",
         "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -1229,9 +1229,9 @@
         "name": "IBKR ForecastTrader",
         "slug": "forecast-trader",
         "shortDescription": "Regulated forecast contracts from Interactive Brokers.",
-        "description": "A regulated platform by Interactive Brokers offering exchange-listed forecast and event contracts on political, economic, financial, and climate events. It provides a secure environment for trading real-world outcomes with limited risk.",
+        "description": "A regulated platform by Interactive Brokers offering exchange-listed forecast and event contracts on political, economic, financial, and climate events. It provides a secure environment for trading real-world outcomes with limited risk. The product's website is now presented as IBKR Prediction Markets.",
         "category": "Platforms",
-        "url": "https://forecasttrader.interactivebrokers.com",
+        "url": "https://www.interactivebrokers.com/predictionmarkets/en/home.php",
         "xUrl": "https://x.com/IBKR",
         "tags": [
             "Regulated",
@@ -1246,7 +1246,7 @@
         "access": "Invite-only",
         "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "IBKR ForecastTrader"
         ],
@@ -1268,7 +1268,7 @@
         "name": "Thales Market",
         "slug": "thales",
         "shortDescription": "Parimutuel prediction markets on Optimism, Arbitrum, and Base.",
-        "description": "A decentralized protocol offering parimutuel markets, enabling peer-to-peer prediction markets and sports betting on Ethereum L2s like Optimism, Arbitrum, and Base. It acts as a liquidity and settlement layer, utilizing Chainlink Data Feeds for trustless resolution.",
+        "description": "A decentralized protocol offering parimutuel markets, enabling peer-to-peer prediction markets and sports betting on Ethereum L2s like Optimism, Arbitrum, and Base. It acts as a liquidity and settlement layer, utilizing Chainlink Data Feeds for trustless resolution. Thales Market is now Overtime.",
         "category": "Platforms",
         "url": "https://thalesmarket.io",
         "xUrl": "https://x.com/thalesmarket",
@@ -1282,9 +1282,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to use. Gas fees on Optimism/Arbitrum/Base.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "blockchain": [
             "Optimism",
             "Arbitrum",
@@ -1399,9 +1399,9 @@
         "pricing": "Freemium",
         "pricingDetails": "Free basic trading. Premium features for advanced copy trading and alerts.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1496,7 +1496,7 @@
         "name": "HashDive",
         "slug": "hashdive",
         "shortDescription": "Powerful Polymarket Analytics platform.",
-        "description": "Hashdive is a powerful Polymarket Analytics platform for deep market and wallet analytics including PnL, positions, scoring, and trends.",
+        "description": "Hashdive is a powerful Polymarket Analytics platform for deep market and wallet analytics including PnL, positions, scoring, and trends. Hashdive is now part of Unusual Predictions, the prediction-market product from Unusual Whales.",
         "category": "Market Intelligence",
         "url": "https://hashdive.com",
         "xUrl": "https://x.com/hash_dive",
@@ -1510,9 +1510,9 @@
         "pricing": "Free",
         "pricingDetails": "Free Polymarket analytics platform.",
         "access": "Public",
-        "status": "active",
+        "status": "acquired",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2025,9 +2025,9 @@
         "pricing": "Freemium",
         "pricingDetails": "Free basic alerts. Premium for advanced watchlists and more alert destinations.",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-03-25",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -2064,9 +2064,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to use. Professional-level trading desk interface.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -3083,9 +3083,9 @@
         "isPromoted": false,
         "pricing": "Free",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-09-20",
-        "lastVerified": "2026-11-20",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Kalshi",
             "Polymarket"
@@ -4011,7 +4011,7 @@
         "description": "Kalshi Eye records every order-book change, trade and settlement on Kalshi, Polymarket and Limitless alongside Chainlink prices, and publishes it as daily Parquet files with an API and an MCP server. Coverage starts 12 October 2026 and is sold in three depths: Explorer ($0, browse markets and download sample days), Research (top of book, trades, 1-minute bars, 1-second snapshots, 250 GB of downloads a month) and Full book (every price level with queue position, Polymarket and Limitless books, 1 TB a month). Every file carries a SHA-256 checksum and the download scripts verify it; S3 sync via aws, rclone or DuckDB is listed as coming soon.",
         "category": "Infrastructure & APIs",
         "url": "https://kalshieye.com",
-        "xUrl": "https://x.com/observepredict",
+        "xUrl": "https://x.com/kalshieye",
         "tags": [
             "Kalshi",
             "Polymarket",
@@ -4027,7 +4027,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-11-02",
-        "lastVerified": "2026-12-11",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Kalshi",
             "Polymarket",
@@ -4155,9 +4155,9 @@
         "pricing": "Custom",
         "pricingDetails": "No public price list: an API key is issued from the dashboard, matching calls are hosted by Layer, and order flow stays between the caller and each venue.",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-11-02",
-        "lastVerified": "2026-12-11",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Kalshi",
             "Polymarket",
