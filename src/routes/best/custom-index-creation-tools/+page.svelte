@@ -228,7 +228,7 @@
     {
       key: 'diy',
       name: 'Venue APIs + indexing',
-      href: '/category/infrastructure-&-apis',
+      href: '/category/infrastructure-apis',
       hrefLabel: 'INFRASTRUCTURE & APIS',
       kind: 'Build it yourself',
       bestFor: 'A team that wants full control of universe, weights, rebalancing and publication, and is willing to run the pipeline.',

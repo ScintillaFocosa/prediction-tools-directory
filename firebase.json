@@ -20,12 +20,72 @@
       },
       {
         "source": "/category/infrastructure",
-        "destination": "/category/infrastructure-&-apis",
+        "destination": "/category/infrastructure-apis",
         "type": 301
       },
       {
         "source": "/category/infrastructure/",
-        "destination": "/category/infrastructure-&-apis",
+        "destination": "/category/infrastructure-apis",
+        "type": 301
+      },
+      {
+        "source": "/category/ai-agents-&-bots",
+        "destination": "/category/ai-agents-bots",
+        "type": 301
+      },
+      {
+        "source": "/category/ai-agents-&-bots/",
+        "destination": "/category/ai-agents-bots",
+        "type": 301
+      },
+      {
+        "source": "/category/ai-agents-%26-bots",
+        "destination": "/category/ai-agents-bots",
+        "type": 301
+      },
+      {
+        "source": "/category/ai-agents-%26-bots/",
+        "destination": "/category/ai-agents-bots",
+        "type": 301
+      },
+      {
+        "source": "/category/information-&-osint",
+        "destination": "/category/information-osint",
+        "type": 301
+      },
+      {
+        "source": "/category/information-&-osint/",
+        "destination": "/category/information-osint",
+        "type": 301
+      },
+      {
+        "source": "/category/information-%26-osint",
+        "destination": "/category/information-osint",
+        "type": 301
+      },
+      {
+        "source": "/category/information-%26-osint/",
+        "destination": "/category/information-osint",
+        "type": 301
+      },
+      {
+        "source": "/category/infrastructure-&-apis",
+        "destination": "/category/infrastructure-apis",
+        "type": 301
+      },
+      {
+        "source": "/category/infrastructure-&-apis/",
+        "destination": "/category/infrastructure-apis",
+        "type": 301
+      },
+      {
+        "source": "/category/infrastructure-%26-apis",
+        "destination": "/category/infrastructure-apis",
+        "type": 301
+      },
+      {
+        "source": "/category/infrastructure-%26-apis/",
+        "destination": "/category/infrastructure-apis",
         "type": 301
       }
     ]

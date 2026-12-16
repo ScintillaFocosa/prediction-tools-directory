@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { toolBySlug, type AlternativesPage } from '$lib/data/alternatives';
-	import type { Tool } from '$lib/data/schema';
+	import { categoryToSlug, type Tool } from '$lib/data/schema';
 
 	export let page: AlternativesPage;
 
@@ -127,7 +127,7 @@
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<a href="/category/{subject.category.toLowerCase().replace(/\s+/g, '-')}" class="hover:text-white uppercase"
+				<a href="/category/{categoryToSlug(subject.category)}" class="hover:text-white uppercase"
 					>COMPARE</a
 				>
 			</li>
@@ -347,7 +347,7 @@
 					>Official site</a
 				>
 				<a
-					href="/category/{subject.category.toLowerCase().replace(/\s+/g, '-')}"
+					href="/category/{categoryToSlug(subject.category)}"
 					class="text-gray-400 hover:text-white underline decoration-dotted underline-offset-2"
 					>{subject.category} category</a
 				>

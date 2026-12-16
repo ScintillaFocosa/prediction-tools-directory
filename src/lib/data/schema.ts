@@ -70,8 +70,14 @@ export type Tool = {
 	compareWith?: string[];
 };
 
+// "&" is dropped rather than kept, so slugs stay URL-safe: "AI Agents & Bots" -> "ai-agents-bots".
+// The old "&" URLs are 301-redirected in firebase.json.
 export const categoryToSlug = (category: string): string =>
-	category.toLowerCase().replace(/\s+/g, '-');
+	category
+		.toLowerCase()
+		.replace(/&/g, ' ')
+		.trim()
+		.replace(/\s+/g, '-');
 
 export const slugToCategory = (slug: string): ToolCategory | undefined =>
 	CATEGORIES.find((category) => categoryToSlug(category) === slug);
