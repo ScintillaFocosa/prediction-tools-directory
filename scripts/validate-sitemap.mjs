@@ -26,7 +26,11 @@ const MUST_INCLUDE = [
   '/compare/predictefy-alternatives',
   '/best/polymarket-tools',
   '/best/kalshi-tools',
-  '/best/manifold-tools'
+  '/best/manifold-tools',
+  '/best/polymarket-copy-trading-bots',
+  '/best/prediction-market-arbitrage-tools',
+  '/best/whale-insider-trackers',
+  '/best/polymarket-api-data-tools'
 ];
 
 const errors = [];

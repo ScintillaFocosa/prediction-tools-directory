@@ -2,7 +2,7 @@ import toolsData from './tools.json';
 import { CATEGORIES, type Tool } from './schema';
 
 // Data-driven landing pages under /best/: one page per market (filtered from each
-// tool's supportedMarkets) and, later, per use case (curated slug lists). Every
+// tool's supportedMarkets) and per use case (curated slug lists). Every
 // count, category breakdown and FAQ answer is computed from tools.json at build
 // time, so the pages cannot drift from the directory.
 
@@ -29,8 +29,8 @@ type UseCasePageConfig = {
 	slug: string;
 	title: string;
 	metaTitle: string;
-	intro: string;
-	/** Curated list; each slug must exist in tools.json and be active. */
+	/** One factual sentence describing the use case, shown before the generated count. */
+	lead: string;
 	toolSlugs: string[];
 	/** How the selection was made, shown in the FAQ. */
 	selectionNote: string;
@@ -107,6 +107,88 @@ const configs: LandingPageConfig[] = [
 		metaTitle: 'Manifold Markets Tools in the Directory',
 		venueIntro:
 			'Manifold is a play-money social prediction market where users create and trade on their own markets.'
+	},
+	{
+		kind: 'use-case',
+		slug: 'polymarket-copy-trading-bots',
+		title: 'Polymarket Copy-Trading Bots',
+		metaTitle: 'Polymarket Copy-Trading Bots and Tools',
+		lead: 'Copy-trading tools mirror the trades of other Polymarket traders into your own wallet or account.',
+		toolSlugs: ['polycool', 'polyfollow', 'polybot', 'olympus', 'coinpilot', 'polytrackers', 'bravado'],
+		selectionNote:
+			'A tool is listed here when its own directory listing describes copying or mirroring other Polymarket traders, and it is marked active.'
+	},
+	{
+		kind: 'use-case',
+		slug: 'prediction-market-arbitrage-tools',
+		title: 'Prediction Market Arbitrage Tools',
+		metaTitle: 'Prediction Market Arbitrage Tools and Scanners',
+		lead: 'Arbitrage tools look for price differences on the same or related events across prediction market venues, or between prediction markets and sportsbooks.',
+		toolSlugs: [
+			'prediction-hunt',
+			'arbbets',
+			'oddpool',
+			'mktgap',
+			'arblense',
+			'spreadcore',
+			'dozor',
+			'arbprediction',
+			'oxygendelta',
+			'arbtrader',
+			'oracle3',
+			'predictefy',
+			'dissonance'
+		],
+		selectionNote:
+			'A tool is listed here when its own directory listing describes arbitrage, arbitrage scanning or alerts, or fee-adjusted price gaps between venues, and it is marked active.'
+	},
+	{
+		kind: 'use-case',
+		slug: 'whale-insider-trackers',
+		title: 'Whale & Insider Trackers',
+		metaTitle: 'Prediction Market Whale and Insider Trackers',
+		lead: 'Whale and insider trackers follow large trades, unusual activity and the wallets behind them on prediction markets.',
+		toolSlugs: [
+			'polysights',
+			'polyalert',
+			'prediedge',
+			'polytrace',
+			'orcalayer',
+			'0xinsider',
+			'prognosx',
+			'virgil',
+			'polytrackers',
+			'polypulse',
+			'probping',
+			'polymarket-analytics',
+			'unusual-predictions'
+		],
+		selectionNote:
+			'A tool is listed here when its own directory listing describes tracking whale trades, large positions, unusual activity or insider-sized trades, and it is marked active.'
+	},
+	{
+		kind: 'use-case',
+		slug: 'polymarket-api-data-tools',
+		title: 'Polymarket API & Data Tools',
+		metaTitle: 'Polymarket API, SDK and Historical Data Tools',
+		lead: 'API and data tools give developers programmatic access to Polymarket markets, trades, order books or wallet data, or publish Polymarket datasets and SDKs.',
+		toolSlugs: [
+			'goldsky',
+			'polyorderbooks',
+			'kalshi-eye',
+			'outcometick',
+			'polyrouter',
+			'pmxt',
+			'predictefy',
+			'eloedge',
+			'jon-becker-prediction-market-analysis',
+			'polyedge',
+			'orcalayer',
+			'pmwallets',
+			'nautilustrader'
+		],
+		selectionNote:
+			'A tool is listed here when its own directory listing describes an API, SDK, data indexer, dataset or historical data covering Polymarket, and it is marked active.'
 	}
 ];
 
@@ -256,22 +338,88 @@ function buildUseCasePage(config: UseCasePageConfig): LandingPage {
 	if (missing.length > 0) {
 		throw new Error('Landing page ' + config.slug + ' references missing tools: ' + missing.join(', '));
 	}
+	const duplicates = config.toolSlugs.filter((slug, i) => config.toolSlugs.indexOf(slug) !== i);
+	if (duplicates.length > 0) {
+		throw new Error('Landing page ' + config.slug + ' lists tools twice: ' + duplicates.join(', '));
+	}
 	const members = config.toolSlugs.map((slug) => toolsBySlug.get(slug)!);
 	const active = members.filter(isActive);
+	// A curated tool that is no longer active drops out of the cards; the sitemap and
+	// llms.txt checks below do not depend on it, and the build log names it.
 	const inactive = members.filter((tool) => !isActive(tool));
+	if (inactive.length > 0) {
+		console.warn(
+			'Landing page ' + config.slug + ' skips non-active tools: ' + inactive.map((t) => t.slug + ' (' + t.status + ')').join(', ')
+		);
+	}
 	const groups = groupByCategory(active);
+	const pricing = pricingBreakdown(active);
+	const markets = [...new Set(active.flatMap((tool) => tool.supportedMarkets ?? []))].sort();
+
+	const faqs: Faq[] = [
+		{
+			q: 'How many tools are on this page?',
+			a:
+				'This page lists ' +
+				plural(active.length, 'active tool') +
+				' from the directory, across ' +
+				plural(groups.length, 'category', 'categories') +
+				': ' +
+				groups.map((g) => g.tools.length + ' in ' + g.category).join(', ') +
+				'.'
+		},
+		{
+			q: 'How were these tools chosen?',
+			a: config.selectionNote + ' The selection is reviewed by hand; it is not an automatic ranking.'
+		}
+	];
+	if (markets.length > 0) {
+		faqs.push({
+			q: 'Which prediction markets do these tools cover?',
+			a:
+				'Across the listings on this page, the supported markets named are: ' +
+				listWords(markets) +
+				'. Each tool page lists the venues that tool supports.'
+		});
+	}
+	if (pricing) {
+		faqs.push({
+			q: 'Are these tools free?',
+			a:
+				'It varies. By the pricing label in each listing, the tools on this page are: ' +
+				pricing +
+				'. Check each tool page and the tool\'s own site for current plans.'
+		});
+	}
+	faqs.push({
+		q: 'How can I suggest a tool for this page?',
+		a: 'Suggest a missing tool or a correction on the submit page, or open an issue in the open-source repository on GitHub.'
+	});
+
 	return {
 		config,
 		slug: config.slug,
 		url: SITE + '/best/' + config.slug,
 		title: config.title,
 		metaTitle: config.metaTitle,
-		metaDescription: config.intro,
-		intro: [config.intro],
+		metaDescription:
+			active.length +
+			' ' +
+			config.title.replace(' & ', ' and ') +
+			' on predictiontools.directory: ' +
+			groups.map((g) => g.category).slice(0, 4).join(', ') +
+			(groups.length > 4 ? ' and more' : '') +
+			', grouped by category.',
+		intro: [
+			config.lead +
+				' predictiontools.directory lists ' +
+				plural(active.length, 'active tool') +
+				' for this use case, grouped by category below.'
+		],
 		tools: active,
 		groups,
-		inactive,
-		faqs: [],
+		inactive: [],
+		faqs,
 		related: []
 	};
 }

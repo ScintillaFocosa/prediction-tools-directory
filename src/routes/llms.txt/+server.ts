@@ -78,6 +78,14 @@ function buildLlmsTxt(): string {
         }
         lines.push('');
     }
+    const useCases = landingPages().filter((page) => page.config.kind === 'use-case');
+    if (useCases.length > 0) {
+        lines.push('## Tools by use case', '');
+        for (const page of useCases) {
+            lines.push('- [' + page.title + '](' + page.url + '): ' + page.tools.length + ' active tools. ' + oneLine(page.intro[0]));
+        }
+        lines.push('');
+    }
 
     lines.push('## Tools by category', '');
     for (const category of CATEGORIES) {
