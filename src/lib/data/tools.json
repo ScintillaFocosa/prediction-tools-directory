@@ -6714,5 +6714,36 @@
             "Web",
             "Telegram"
         ]
+    },
+    {
+        "id": "ledger-check",
+        "name": "Ledger Check",
+        "slug": "ledger-check",
+        "shortDescription": "Free browser tool that compares a Polymarket bot's journal with the wallet's history CSV and traces each discrepancy to its source rows.",
+        "description": "Ledger Check compares a Polymarket bot's journal with cash flows from the wallet's legacy history CSV and lets developers trace each discrepancy to its source rows. The free browser demo includes a worked example and runs entirely in the browser, so uploaded files stay on the user's device. An optional offline Python CLI, Ledger Check Pro, adds saved field mappings, baseline comparisons and CSV reports.",
+        "category": "Analysis Tools",
+        "url": "https://koni20.github.io/ledger-check-demo/",
+        "xUrl": "https://koni20.github.io/ledger-check-demo/",
+        "tags": [
+            "Polymarket",
+            "CSV",
+            "Cash flow",
+            "Reconciliation"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "The browser demo is free. Ledger Check Pro, an offline Python CLI, is a one-time $49 purchase: https://koniquest72.gumroad.com/l/ledger-check-pro",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-16",
+        "lastVerified": "2026-12-16",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "Python CLI"
+        ],
+        "apiAccess": "No API. The browser demo reads local CSV files, and Pro is an offline Python CLI."
     }
 ]
