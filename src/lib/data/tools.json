@@ -430,9 +430,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to use. Real-time Polymarket analytics dashboard.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1110,12 +1110,12 @@
     },
     {
         "id": "zeitgeist",
-        "name": "Zeitgeist",
+        "name": "Fenyx (formerly Zeitgeist)",
         "slug": "zeitgeist",
         "shortDescription": "Decentralized prediction market and futarchy protocol on Polkadot.",
-        "description": "An evolving decentralized prediction market and futarchy protocol built as a parachain on Polkadot/Kusama. It harnesses collective wisdom by enabling users to create and trade on prediction markets.",
+        "description": "An evolving decentralized prediction market and futarchy protocol built as a parachain on Polkadot/Kusama. It harnesses collective wisdom by enabling users to create and trade on prediction markets. The former Zeitgeist app now runs as Fenyx, a beta on the Polkadot Hub test network using test USDC.",
         "category": "Platforms",
-        "url": "https://zeitgeist.pm",
+        "url": "https://app.zeitgeist.pm/",
         "xUrl": "https://x.com/ZeitgeistPM",
         "tags": [
             "Polkadot",
@@ -1127,9 +1127,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to use. Gas fees on Polkadot/Kusama.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-01",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "blockchain": [
             "Polkadot",
             "Kusama"
@@ -1166,9 +1166,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to trade. Solana gas fees apply.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-01",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "blockchain": [
             "Solana"
         ],
@@ -1546,9 +1546,9 @@
         "pricing": "Free",
         "pricingDetails": "Free leaderboard. Real-time trader performance tracking.",
         "access": "Public",
-        "status": "shut-down",
+        "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-10-03",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -1809,9 +1809,9 @@
         "pricing": "Free",
         "pricingDetails": "Free analytics and aggregation layer.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-15",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -2197,7 +2197,7 @@
         "description": "An intuitive, user-friendly Polymarket interface designed with powerful AI tools to make prediction markets more accessible for all. Trade smarter with AI-powered insights, simplified interfaces, real-time market intelligence, and dedicated chat functionality that helps both novices and pros discover and execute opportunities more efficiently.",
         "category": "Trading Terminals",
         "url": "https://www.polysimplr.com",
-        "xUrl": "https://x.com/polysimplr",
+        "xUrl": "https://www.polysimplr.com",
         "tags": [
             "Interface",
             "AI",
@@ -2208,9 +2208,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to use. AI-powered features included.",
         "access": "Public",
-        "status": "shut-down",
+        "status": "active",
         "addedDate": "2026-04-01",
-        "lastVerified": "2026-09-09",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2433,9 +2433,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to use. USDC rewards for accurate predictions. Sui gas fees apply.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-06-25",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "blockchain": [
             "Sui"
         ],
@@ -2890,9 +2890,9 @@
         "isPromoted": false,
         "pricing": "Free",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-07-30",
-        "lastVerified": "2026-11-20",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -4264,7 +4264,7 @@
         "description": "Share is a consumer app for prediction markets: one account and one portfolio, with markets from Polymarket and Hyperliquid's HIP-4 shown side by side and the better price visible before you trade. It runs on web and mobile, covers sports, politics, crypto, eSports, elections and geopolitics, and keeps cash and position value on the same screen. The account began in 2025 as a social app for sharing on-chain trades; the prediction-market product arrived in September 2026, so older coverage describes a different product.",
         "category": "Trading Terminals",
         "url": "https://share.xyz",
-        "xUrl": "https://x.com/sharexyz",
+        "xUrl": "https://share.xyz",
         "tags": [
             "Trading Terminal",
             "Polymarket",
@@ -4277,7 +4277,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-11-03",
-        "lastVerified": "2026-12-11",
+        "lastVerified": "2026-12-16",
         "supportedMarkets": [
             "Polymarket",
             "Hyperliquid"
