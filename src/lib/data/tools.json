@@ -6838,5 +6838,774 @@
             "Web"
         ],
         "apiAccess": "No public API listed on predictscope.app (checked 2026-12-16)."
-    }
+    },
+  {
+    "id": "traderline",
+    "name": "Traderline",
+    "slug": "traderline",
+    "shortDescription": "Ladder-based trading software for Polymarket and Betfair, with real-time charts and one-click execution.",
+    "description": "Traderline is trading software built around a price ladder, originally for the Betfair exchange and extended to Polymarket in 2026. It offers real-time charts, one-click execution and a monthly leaderboard. The Polymarket version is non-custodial, so funds stay with the user. The site says the software has had no subscription or premium charge since May 21, 2026, and reports 150,000+ registered traders across 20+ countries as of June 2026.",
+    "category": "Trading Terminals",
+    "url": "https://traderline.com",
+    "xUrl": "https://x.com/TraderlineApp",
+    "tags": [
+      "Trading Terminal",
+      "Polymarket",
+      "Ladder",
+      "Sports",
+      "Non-custodial"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "The site says Traderline has no subscription and no gated access on any exchange it supports, and that it has been free since May 21, 2026. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Desktop"
+    ],
+    "features": [
+      "Price Ladder",
+      "Real-Time Charts",
+      "One-Click Execution",
+      "Monthly Leaderboard",
+      "Betfair Support"
+    ]
+  },
+  {
+    "id": "election-betting-odds",
+    "name": "Election Betting Odds",
+    "slug": "election-betting-odds",
+    "shortDescription": "Averages live US election odds from Polymarket, Kalshi, PredictIt, Betfair and Smarkets, with a track record.",
+    "description": "Election Betting Odds, run by Maxim Lott and John Stossel, shows live betting odds for US elections such as the 2028 presidential race. For each candidate it lists the bid-ask range and amount bet on each venue and combines them into one average chance, updating every minute. It also publishes charts and a track record of how the odds compared with outcomes. It also covers the Betfair and Smarkets exchanges.",
+    "category": "Analysis Tools",
+    "url": "https://electionbettingodds.com",
+    "xUrl": "https://electionbettingodds.com",
+    "tags": [
+      "Politics",
+      "Odds Comparison",
+      "Aggregator",
+      "Live Odds",
+      "Data"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Public website with no paid tier shown on the pages checked. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi",
+      "PredictIt"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Cross-Venue Odds Average",
+      "Per-Venue Bid-Ask Ranges",
+      "Charts",
+      "Accuracy Track Record"
+    ]
+  },
+  {
+    "id": "kalshi-pro",
+    "name": "Kalshi Pro",
+    "slug": "kalshi-pro",
+    "shortDescription": "Kalshi's own desktop trading workstation with multi-market layouts, a market screener and bulk order management.",
+    "description": "Kalshi Pro is a desktop trading workstation released by Kalshi on July 13, 2026. It uses the same Kalshi account, balance and exchange as the standard app, and is aimed at people trading many markets at once. Its Canvas view lays out several markets, each with its own order book, chart and order panel, in saved layouts, and resting orders can be amended, cancelled in batches or repriced by dragging them on the book. An active markets screener ranks roughly 2,000 markets by price, spread, depth and rolling five-minute volume, alongside a continuous trade tape. Kalshi prediction markets and perpetual futures can both be traded on Pro. First-party product from Kalshi.",
+    "category": "Trading Terminals",
+    "url": "https://pro.kalshi.com/",
+    "xUrl": "https://x.com/Kalshi",
+    "tags": [
+      "Kalshi",
+      "Trading Terminal",
+      "Terminal",
+      "Order Book",
+      "Advanced UI"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "No separate price for Kalshi Pro is stated on the login page or in the launch announcement checked. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Kalshi"
+    ],
+    "platform": [
+      "Web",
+      "Desktop"
+    ],
+    "features": [
+      "Multi-Market Canvas Layouts",
+      "Active Markets Screener",
+      "Trade Tape",
+      "Bulk Order Management",
+      "Perpetual Futures Interface"
+    ]
+  },
+  {
+    "id": "dune-prediction-markets",
+    "name": "Dune Prediction Markets",
+    "slug": "dune-prediction-markets",
+    "shortDescription": "Dune dashboard comparing prediction market venues by volume, open interest, venue share and top markets.",
+    "description": "Dune, an onchain analytics platform, publishes prediction market pages that compare venues by volume, open interest, venue share and the markets drawing the most money, with separate pages for Polymarket, Kalshi and Hyperliquid HIP-4. Volume is measured as notional value, counting every contract at its $1 face value. The underlying curated tables can be queried in the Dune workbench or accessed through its API, MCP server and data shares.",
+    "category": "Market Intelligence",
+    "url": "https://dune.com/markets/prediction-markets",
+    "xUrl": "https://x.com/Dune",
+    "tags": [
+      "Analytics",
+      "Data",
+      "Market Data",
+      "On-Chain Data",
+      "API"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "The prediction market pages are publicly viewable without payment. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket",
+      "Hyperliquid HIP-4"
+    ],
+    "platform": [
+      "Web",
+      "API",
+      "MCP"
+    ],
+    "features": [
+      "Venue Volume and Open Interest",
+      "Venue Market Share",
+      "Top Markets",
+      "Curated Prediction Market Tables"
+    ],
+    "apiAccess": "Dune offers API, MCP, WebSocket feeds and Snowflake/Databricks/BigQuery datashares for its curated prediction-market tables (listed on dune.com/markets/prediction-markets, checked 2026-12-17)."
+  },
+  {
+    "id": "octagon-ai",
+    "name": "Octagon AI",
+    "slug": "octagon-ai",
+    "shortDescription": "AI research reports for Kalshi and Polymarket comparing model probabilities with live market prices.",
+    "description": "Octagon publishes research reports on Kalshi and Polymarket markets that compare its model probability with the live market price and cite their sources. The site says it covers more than 1,000 active Kalshi and Polymarket markets. It also runs a Trust Index that scores open markets from 0 to 100 and strategy baskets that bundle several Kalshi contracts around one thesis. The research is available through the website, an MCP server, an agents API and a trading CLI. Octagon says it is backed by AI Fund.",
+    "category": "Market Intelligence",
+    "url": "https://www.octagonai.co",
+    "xUrl": "https://x.com/octagonaico",
+    "tags": [
+      "Research",
+      "AI",
+      "Kalshi",
+      "Polymarket",
+      "MCP"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Research pages can be browsed on the site. Paid plans: Plus $17/month and Pro $41/month, both billed annually, with a free trial; Enterprise is custom. Source: octagonai.co/pricing, checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "platform": [
+      "Web",
+      "API",
+      "MCP"
+    ],
+    "features": [
+      "Model vs Market Probability Reports",
+      "Cited Sources",
+      "Trust Index",
+      "Strategy Baskets",
+      "MCP Server and API"
+    ],
+    "apiAccess": "MCP server, Agents API, Agent SDK and Trading CLI listed under Developers on octagonai.co (checked 2026-12-17)."
+  },
+  {
+    "id": "tape-markets",
+    "name": "TAPE Markets",
+    "slug": "tape-markets",
+    "shortDescription": "Institutional Polymarket data and trading terminal with labelled markets and wallets, flow analysis, API and MCP.",
+    "description": "TAPE Markets is a data and trading platform for Polymarket aimed at funds, research teams and developers. It labels Polymarket markets and wallets, for example as market makers or high-frequency traders, and shows flow by trader type, order book depth and wallet profiles. The site reports 2.28B Polymarket trades, 3.3M wallets tracked and trade history from November 2022, as of November 2026. Data is available through a JSON API, an MCP server and a Snowflake datashare, and the site offers free public tools such as a leaderboard, whale tracker and wallet tracker.",
+    "category": "Market Intelligence",
+    "url": "https://tapemarkets.io",
+    "xUrl": "https://x.com/TAPE_Markets",
+    "tags": [
+      "Polymarket",
+      "Data",
+      "Wallet Analytics",
+      "Market Data",
+      "API"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "Pricing is not published; access is arranged through a demo request. Accredited journalists and researchers can apply for free access for 12 months. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web",
+      "API",
+      "MCP"
+    ],
+    "features": [
+      "Wallet and Market Labels",
+      "Flow by Trader Type",
+      "Polymarket Leaderboard",
+      "Whale and Wallet Trackers",
+      "API, MCP and Datashare"
+    ],
+    "apiAccess": "JSON API covering every Polymarket trade since November 2022 plus wallet labels, an MCP server and a Snowflake datashare (tapemarkets.io, checked 2026-12-17)."
+  },
+  {
+    "id": "polymarketscan",
+    "name": "PolymarketScan",
+    "slug": "polymarketscan",
+    "shortDescription": "Free Polymarket analytics dashboard with a market scanner, trader histories and a whale trade feed.",
+    "description": "PolymarketScan is a free analytics dashboard for Polymarket. It lists active markets by 24-hour volume, ranks the highest-volume traders with their lifetime profit and loss, and shows recent large trades of $1,000 or more. Wallet pages show a trader's positions and trade history. The site says its data comes from the Polymarket CLOB and the Polygon blockchain.",
+    "category": "Market Intelligence",
+    "url": "https://polymarketscan.org",
+    "xUrl": "https://x.com/PredictionScan",
+    "tags": [
+      "Polymarket",
+      "Analytics",
+      "Whale Tracking",
+      "Trader Analytics",
+      "Leaderboard"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "The site describes itself as always free. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Market Scanner",
+      "Top Traders by Volume",
+      "Whale Trade Feed",
+      "Wallet Position History"
+    ]
+  },
+  {
+    "id": "quiver-prediction-market-trades",
+    "name": "Quiver Quantitative Prediction Market Trades",
+    "slug": "quiver-prediction-market-trades",
+    "shortDescription": "Quiver Quantitative feed of large prediction market trades on Polymarket, plus a Kalshi macro odds page.",
+    "description": "Quiver Quantitative, an alternative-data site, has a Prediction Market Trades page that lists recent large trades with side, outcome, size, price and estimated amount, sourced from Polymarket. It also has a Kalshi Macro Market Odds page that uses Kalshi markets to show historical and real-time market-based predictions for inflation and the federal funds rate.",
+    "category": "Market Intelligence",
+    "url": "https://www.quiverquant.com/large-trades",
+    "xUrl": "https://x.com/QuiverQuant",
+    "tags": [
+      "Polymarket",
+      "Kalshi",
+      "Whale Tracking",
+      "Data",
+      "Analytics"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Quiver Premium costs $25/month (quiverquant.com, checked earlier on 2026-12-17). Which parts of the prediction market pages need Premium was not checked.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Large Trade Feed",
+      "Kalshi Macro Odds",
+      "Inflation and Fed Rate Predictions"
+    ]
+  },
+  {
+    "id": "tradytics-probabilities",
+    "name": "Tradytics Probabilities",
+    "slug": "tradytics-probabilities",
+    "shortDescription": "Tradytics page comparing prediction market probabilities for index, Fed, CPI and earnings questions.",
+    "description": "Tradytics Probabilities is a page on Tradytics, a market data platform, that shows live probabilities for finance questions such as S&P 500 and Nasdaq-100 levels, individual stocks and earnings. It compares prediction market probabilities with options pricing and historical outcomes. The page says it is free for everyone.",
+    "category": "Analysis Tools",
+    "url": "https://tradytics.com/probabilities",
+    "xUrl": "https://x.com/tradytics",
+    "tags": [
+      "Analytics",
+      "Kalshi",
+      "Polymarket",
+      "Economics",
+      "Data"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "The Probabilities page says it is free for everyone. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Index and Stock Probabilities",
+      "Comparison with Options Pricing",
+      "Historical Outcomes"
+    ]
+  },
+  {
+    "id": "kreo",
+    "name": "Kreo",
+    "slug": "kreo",
+    "shortDescription": "Copy trading, wallet tracking, unusual-activity alerts and news for Polymarket and Kalshi.",
+    "description": "Kreo offers copy trading, wallet tracking, an unusual-activity tracker and real-time news and alerts for prediction markets. It comes as a website and as Telegram bots for Polymarket and Kalshi. The site says wallets are secured with Privy and that two-factor authentication is available.",
+    "category": "AI Agents & Bots",
+    "url": "https://kreo.app",
+    "xUrl": "https://x.com/kreoapp",
+    "tags": [
+      "Copy Trading",
+      "Wallet Tracking",
+      "Telegram",
+      "Polymarket",
+      "Kalshi"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "No price list was found on the landing page. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "platform": [
+      "Web",
+      "Telegram"
+    ],
+    "features": [
+      "Copy Trading",
+      "Wallet Tracker",
+      "Unusual Activity Tracker",
+      "Real-Time News and Alerts"
+    ]
+  },
+  {
+    "id": "preddy",
+    "name": "Preddy",
+    "slug": "preddy",
+    "shortDescription": "Prediction market trading front end with copy trading, trader pages, combos and category hubs.",
+    "description": "Preddy is a trading interface for prediction markets with markets across politics, sports, esports, crypto, weather, finance and other categories. It includes copy trading, trader pages, combos, a watchlist, a portfolio view and a feed of large buys. It appears on the Polymarket builders leaderboard, which tracks apps that route orders to Polymarket.",
+    "category": "Trading Terminals",
+    "url": "https://preddy.trade",
+    "xUrl": "https://x.com/preddytrade",
+    "tags": [
+      "Polymarket",
+      "Trading Terminal",
+      "Copy Trading",
+      "Trader Tracking",
+      "Portfolio"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "No price list was found on the pages checked. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Copy Trading",
+      "Trader Pages",
+      "Combos",
+      "Watchlist and Portfolio",
+      "Large Buys Feed"
+    ]
+  },
+  {
+    "id": "polygun",
+    "name": "PolyGun",
+    "slug": "polygun",
+    "shortDescription": "Telegram trading bot for Polymarket with instant orders, copy trading, limit orders and portfolio tracking.",
+    "description": "PolyGun is a Telegram bot for trading on Polymarket. It lets users browse markets, buy and sell, set limit orders, copy trades from other wallets in real time and track open and closed positions and daily profit and loss. The bot creates a trading wallet that users can export, and deposits can be bridged from Polygon, Solana, Ethereum and BNB. PolyGun acquired Polymarket Analytics in March 2026.",
+    "category": "AI Agents & Bots",
+    "url": "https://polygun.live",
+    "xUrl": "https://x.com/Polygun_",
+    "tags": [
+      "Telegram",
+      "Polymarket",
+      "Copy Trading",
+      "Trading Bot",
+      "Portfolio"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "PolyGun charges a 1% fee on each transaction, buys and sells (polygun.live FAQ, checked 2026-12-17).",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Telegram"
+    ],
+    "features": [
+      "Telegram Trading",
+      "Copy Trading",
+      "Limit Orders",
+      "Portfolio and PnL Tracking",
+      "Smart Wallets List"
+    ]
+  },
+  {
+    "id": "chainui",
+    "name": "chainui",
+    "slug": "chainui",
+    "shortDescription": "Live esports trading terminal on Polymarket with order book, ladder, grids, take-profit/stop-loss and hotkeys.",
+    "description": "chainui is a trading terminal for live esports markets on Polymarket, covering Dota 2, CS2, LoL, Valorant and other titles, and it also lists UFC, boxing and basketball. A Lite view offers one-tap bets and partial sells, while the Pro view adds the full order book and price ladder, limit orders and grids, server-side take-profit and stop-loss, and hotkeys. Funds stay in the user's own Polymarket wallet. chainui charges 0.2% on taker fills and nothing on maker orders.",
+    "category": "Trading Terminals",
+    "url": "https://chainui.app",
+    "xUrl": "https://x.com/chainuiapp",
+    "tags": [
+      "Polymarket",
+      "Trading Terminal",
+      "Sports",
+      "Ladder",
+      "Hotkeys"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "chainui fee: 0.2% on taker fills, none on maker orders, plus Polymarket fees (chainui.app, checked 2026-12-17).",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Live Esports Markets",
+      "Order Book and Price Ladder",
+      "Limit Orders and Grids",
+      "Take-Profit and Stop-Loss",
+      "Hotkeys"
+    ]
+  },
+  {
+    "id": "probalytics",
+    "name": "Probalytics",
+    "slug": "probalytics",
+    "shortDescription": "Historical full-depth order book and trade data for Polymarket and Kalshi, via ClickHouse SQL, REST or Parquet.",
+    "description": "Probalytics provides historical order book and trade data for Polymarket and Kalshi. It stores full-depth order book snapshots on every change, timestamped to the millisecond, with Polymarket books since November 2025 and Kalshi books since May 2026; markets go back to October 2020 and fills to 2022. Data can be queried in ClickHouse SQL, pulled over a REST API or exported as Parquet.",
+    "category": "Infrastructure & APIs",
+    "url": "https://www.probalytics.io",
+    "xUrl": "https://x.com/probalytics_io",
+    "tags": [
+      "Historical Data",
+      "Order Book",
+      "API",
+      "SQL",
+      "Data"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Free plan: prices and trades on both venues for the last 30 days, REST API at 5 requests a minute. Research $69/month adds full history, candles and ClickHouse SQL; Trader $269/month adds the tick-level order book and Parquet files. 3-day free trial. Source: probalytics.io/pricing, checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "platform": [
+      "Web",
+      "API"
+    ],
+    "features": [
+      "Full-Depth Order Book Snapshots",
+      "Trade History",
+      "ClickHouse SQL",
+      "REST API",
+      "Parquet Export"
+    ],
+    "apiAccess": "REST API and ClickHouse SQL access, with Parquet exports on higher plans (probalytics.io/pricing, checked 2026-12-17)."
+  },
+  {
+    "id": "sharktool",
+    "name": "Sharktool",
+    "slug": "sharktool",
+    "shortDescription": "Desktop trading software for Polymarket with latency display, side-by-side markets and percentage staking.",
+    "description": "Sharktool is desktop trading software, with a Portuguese-language site, offered in versions for several exchanges. Its Polymarket version, listed under prediction markets, shows connection latency in real time, opens several markets side by side, sizes stakes as a percentage of the bankroll, cancels orders quickly and runs hedges and order sequences in one click. It runs on Windows, Mac and Linux. A Betfair version is announced as coming soon.",
+    "category": "Trading Terminals",
+    "url": "https://sharktool.com",
+    "xUrl": "https://x.com/SharktoolApp",
+    "tags": [
+      "Polymarket",
+      "Trading Terminal",
+      "Desktop",
+      "Execution",
+      "Sports"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "The site says there is no monthly fee. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Desktop"
+    ],
+    "features": [
+      "Real-Time Latency Display",
+      "Multiple Markets Side by Side",
+      "Percentage Staking",
+      "Quick Order Cancellation",
+      "One-Click Hedges and Order Sequences"
+    ]
+  },
+  {
+    "id": "layback",
+    "name": "Layback",
+    "slug": "layback",
+    "shortDescription": "Brazilian sports trading ecosystem on Polymarket with back/lay trading, live stats, copy trading and bots.",
+    "description": "Layback is a Portuguese-language sports trading ecosystem. Its Polymarket product offers back and lay trading on football, basketball, tennis, politics and crypto, live match statistics, copy trading, rule-based bots, backtesting, a results dashboard and practice simulators. Other Layback products include Layback Bot, Layback X for manual ladder trading, Layback Backtest and a marketplace of ready-made strategies. The site says funds stay in the user's own wallet and reports more than 15,000 users.",
+    "category": "Trading Terminals",
+    "url": "https://www.layback.trade",
+    "xUrl": "https://x.com/Laybacktrade",
+    "tags": [
+      "Polymarket",
+      "Trading Terminal",
+      "Sports",
+      "Copy Trading",
+      "Backtesting"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "No price list was found on the landing page. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Back and Lay Trading",
+      "Live Match Statistics",
+      "Copy Trading",
+      "Rule-Based Bots",
+      "Backtesting"
+    ]
+  },
+  {
+    "id": "polytraderpro",
+    "name": "PolyTraderPro",
+    "slug": "polytraderpro",
+    "shortDescription": "Desktop app for Polymarket with multi-wallet support, price and order-fill alerts, and split, merge and convert shares.",
+    "description": "PolyTraderPro is a desktop app for trading on Polymarket, available for macOS, Windows and Linux. It connects any number of wallets and switches between them, shows trade history, and supports splitting, merging and converting shares, including on negative-risk markets. It can sound alerts when liquidity is added at a set price and when maker orders fill, and offers an optional confirmation prompt before large trades.",
+    "category": "Trading Terminals",
+    "url": "https://polytraderpro.com",
+    "xUrl": "https://polytraderpro.com",
+    "tags": [
+      "Polymarket",
+      "Trading Terminal",
+      "Alerts",
+      "Portfolio",
+      "Desktop"
+    ],
+    "isPromoted": false,
+    "pricing": "Custom",
+    "pricingDetails": "No price is stated on the landing page. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Desktop"
+    ],
+    "features": [
+      "Multiple Wallets",
+      "Trade History",
+      "Price and Liquidity Alerts",
+      "Maker Order Fill Alerts",
+      "Split, Merge and Convert Shares"
+    ]
+  },
+  {
+    "id": "brier-fyi",
+    "name": "Brier.fyi",
+    "slug": "brier-fyi",
+    "shortDescription": "Scores and compares accuracy of Kalshi, Manifold, Metaculus and Polymarket with Brier scores.",
+    "description": "Brier.fyi measures how accurate prediction markets are using the Brier score, calculated from platform API data. It shows scores across platforms and grades Kalshi, Manifold, Metaculus and Polymarket against each other on matched questions by category, rewarding markets that are correct, confident and early. The project began in July 2023 as Calibration City, a calibration plot for Manifold, and launched as Brier.fyi in 2025. It says it received grants from the Manifold Community Fund and EA Community Choice programs.",
+    "category": "Analysis Tools",
+    "url": "https://brier.fyi",
+    "xUrl": "https://brier.fyi",
+    "tags": [
+      "Calibration",
+      "Brier Score",
+      "Research",
+      "Data",
+      "Forecasting"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Public website with no paid tier shown. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Kalshi",
+      "Manifold",
+      "Metaculus",
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Brier Scores by Platform",
+      "Cross-Platform Comparison on Matched Questions",
+      "Category Grades",
+      "Calibration Charts"
+    ]
+  },
+  {
+    "id": "your-prediction-edge",
+    "name": "Your Prediction Edge",
+    "slug": "your-prediction-edge",
+    "shortDescription": "Odds aggregator for Kalshi, Polymarket, PredictIt, Metaculus and Manifold, with arbitrage flags and whales.",
+    "description": "Your Prediction Edge compares odds for the same question across Kalshi, Polymarket, PredictIt, Metaculus and Manifold in one dashboard. It flags price gaps between venues as arbitrage opportunities and includes a whale tracker and portfolio view. The site says it tracks more than 2,500 markets across 11 categories.",
+    "category": "Analysis Tools",
+    "url": "https://yourpredictionedge.com",
+    "xUrl": "https://x.com/PredictionEdges",
+    "tags": [
+      "Aggregator",
+      "Odds Comparison",
+      "Arbitrage",
+      "Multi-platform",
+      "Whale Tracking"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Free plan available; a Pro plan adds whale alerts, 90 days of history and a full arbitrage calculator with fee math. The Pro price was not visible on the pricing page checked. Source: yourpredictionedge.com/pricing, checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket",
+      "PredictIt",
+      "Metaculus",
+      "Manifold"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Cross-Venue Odds Comparison",
+      "Arbitrage Flags",
+      "Whale Tracker",
+      "Portfolio"
+    ]
+  },
+  {
+    "id": "predictpal",
+    "name": "PredictPal",
+    "slug": "predictpal",
+    "shortDescription": "Side-by-side comparison of how 15 prediction market venues price the same question, with a consensus.",
+    "description": "PredictPal is a third-party aggregator of public prediction market data. It shows how different venues price the same question side by side, adds a blended consensus number and AI summaries, and links each market back to its source. Its listed sources are Polymarket, Kalshi, Manifold, PredictIt, Hyperliquid, Myriad, Azuro, Limitless, Futuur, ForecastEx, InsightX, XO Market, Smarkets, SX Bet and Metaculus. It does not offer trading. It is free on the web and iPhone. It also covers the Futuur, ForecastEx, InsightX and Smarkets venues.",
+    "category": "Analysis Tools",
+    "url": "https://www.predictpal.app",
+    "xUrl": "https://www.predictpal.app",
+    "tags": [
+      "Aggregator",
+      "Odds Comparison",
+      "Multi-platform",
+      "Live Odds",
+      "iOS"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "The site describes PredictPal as free on web and iPhone. Checked 2026-12-17.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi",
+      "Manifold",
+      "PredictIt",
+      "Hyperliquid",
+      "Myriad",
+      "Azuro",
+      "Limitless",
+      "XO Market",
+      "SX Bet",
+      "Metaculus"
+    ],
+    "platform": [
+      "Web",
+      "iOS"
+    ],
+    "features": [
+      "Side-by-Side Venue Comparison",
+      "Blended Consensus",
+      "AI Summaries",
+      "Watchlist and Alerts"
+    ]
+  }
 ]
