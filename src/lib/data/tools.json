@@ -7607,5 +7607,66 @@
       "AI Summaries",
       "Watchlist and Alerts"
     ]
+  },
+  {
+    "id": "rivo",
+    "name": "Rivo",
+    "slug": "rivo",
+    "shortDescription": "Prediction market data platform and bot execution: every trade on 5 venues by API, streams and MCP, plus live bots.",
+    "description": "Rivo is a data platform and bot execution platform for prediction markets. It ingests every market and every trade on Kalshi, Polymarket, Polymarket US, Gemini and Hyperliquid, keeps a settled record for every trader it can identify, and serves that data through a REST API, SSE streams, webhooks and a remote MCP server. On the same data, users build copy-trading, market and data bots, backtest them, and run them on paper or live through their own venue accounts with per-trade and daily limits.",
+    "category": "Infrastructure & APIs",
+    "url": "https://rivo.markets",
+    "xUrl": "https://x.com/rivomarkets",
+    "xHandle": "@rivomarkets",
+    "websiteName": "Rivo",
+    "tags": [
+      "Data API",
+      "MCP",
+      "Trading Bots",
+      "Copy Trading",
+      "Kalshi",
+      "Polymarket",
+      "Hyperliquid",
+      "Backtesting"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "$12 a week, $25 a month, or Rivo Pro at $45 a month; every plan includes the API, MCP access and bots. Checked 2026-12-18.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-18",
+    "lastVerified": "2026-12-18",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US",
+      "Gemini",
+      "Hyperliquid"
+    ],
+    "eligibility": "Anyone can subscribe; trading eligibility follows each venue's own rules. Source: rivo.markets, checked 2026-12-18.",
+    "apiAccess": "Documented REST API (v2), SSE streams, webhooks and a remote MCP server at https://api.rivo.markets/mcp/v2. Source: https://rivo.markets/docs, checked 2026-12-18.",
+    "goodFor": [
+      "Trade and trader data across five venues in one API",
+      "Running copy-trading and rule-based bots live without hosting anything"
+    ],
+    "notGoodFor": [
+      "Users who only want a free odds viewer"
+    ],
+    "platform": [
+      "Web",
+      "Telegram"
+    ],
+    "features": [
+      "Every Trade on 5 Venues",
+      "Trader Records",
+      "REST API",
+      "SSE Streams",
+      "Webhooks",
+      "MCP Server",
+      "Copy-Trading Bots",
+      "Market and Data Bots",
+      "Backtesting",
+      "Paper and Live Execution"
+    ]
   }
 ]
