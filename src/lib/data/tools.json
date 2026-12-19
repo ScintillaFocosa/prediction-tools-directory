@@ -1853,7 +1853,7 @@
         "pricing": "Paid",
         "pricingDetails": "API-based pricing for developers integrating prediction market data.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-20",
         "lastVerified": "2026-12-15",
         "supportedMarkets": [
