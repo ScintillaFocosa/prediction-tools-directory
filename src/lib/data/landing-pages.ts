@@ -168,6 +168,27 @@ const configs: LandingPageConfig[] = [
 	},
 	{
 		kind: 'use-case',
+		slug: 'prediction-market-aggregators',
+		title: 'Prediction Market Aggregators',
+		metaTitle: 'Prediction Market Aggregators: Compare Odds Across Venues',
+		lead: 'Prediction market aggregators pull the same events from several venues, such as Polymarket and Kalshi, into one place, so you can compare odds, combine prices or trade across venues from a single interface or API.',
+		toolSlugs: [
+			'prediction-hunt',
+			'oddpool',
+			'your-prediction-edge',
+			'predictpal',
+			'predxy',
+			'thetradefox',
+			'cobot',
+			'predictefy',
+			'pmxt',
+			'synpath'
+		],
+		selectionNote:
+			'A tool is listed here when its own directory listing describes combining markets, odds or order routing from more than one prediction market venue into a single view, interface or API, and it is marked active.'
+	},
+	{
+		kind: 'use-case',
 		slug: 'polymarket-api-data-tools',
 		title: 'Polymarket API & Data Tools',
 		metaTitle: 'Polymarket API, SDK and Historical Data Tools',
@@ -438,3 +459,9 @@ export const landingPages = (): LandingPage[] => {
 
 export const landingPage = (slug: string): LandingPage | undefined =>
 	landingPages().find((page) => page.slug === slug);
+
+/** The /best/ pages whose tool cards include this tool (active members only), for links from tool pages. */
+export const landingLinksFor = (toolSlug: string): { href: string; label: string }[] =>
+	landingPages()
+		.filter((page) => page.tools.some((tool) => tool.slug === toolSlug))
+		.map((page) => ({ href: '/best/' + page.slug, label: page.title }));

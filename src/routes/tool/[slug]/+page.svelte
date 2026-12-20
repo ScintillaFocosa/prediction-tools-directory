@@ -18,6 +18,9 @@
     // phrase, because that is the query these pages exist to answer.
     $: alternativesLinks = data.alternativesLinks ?? [];
 
+    // /best/ collections whose cards include this tool (same source as those pages).
+    $: bestLinks = data.bestLinks ?? [];
+
     // Custom-index guide links. Only the tools that actually appear in that guide's table get
     // this block; the sentence has to be true of the specific tool, so it lives here keyed by slug
     // rather than being generated from the record.
@@ -415,6 +418,26 @@
                         </p>
                     </div>
                     {/each}
+                    {/if}
+
+                    {#if bestLinks.length > 0}
+                    <div class="border border-neon-green/30 bg-terminal-black p-5">
+                        <h3 class="text-sm font-mono text-gray-500 uppercase tracking-wider mb-3">
+                            Featured in
+                        </h3>
+                        <ul class="flex flex-wrap gap-2">
+                            {#each bestLinks as link}
+                            <li>
+                                <a
+                                    href={link.href}
+                                    class="inline-block border border-terminal-slate px-3 py-1 text-sm font-mono text-neon-green hover:border-neon-green hover:text-white transition-colors"
+                                >
+                                    Best {link.label} →
+                                </a>
+                            </li>
+                            {/each}
+                        </ul>
+                    </div>
                     {/if}
 
                     {#if t.pricingDetails}

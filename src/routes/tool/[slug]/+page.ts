@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import tools from '$lib/data/tools.json';
 import { compareLinksFor } from '$lib/data/compare';
 import { alternativesLinksFor } from '$lib/data/alternatives';
+import { landingLinksFor } from '$lib/data/landing-pages';
 import type { PageLoad, EntryGenerator } from './$types';
 
 const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
@@ -83,7 +84,9 @@ export const load: PageLoad = ({ params }) => {
         compareLinks: compareLinksFor(tool.slug),
         // "X alternatives" pages for this tool, from the editorial alternatives catalogue.
         // Anchor text carries the exact query phrase, which is where these queries land.
-        alternativesLinks: alternativesLinksFor(tool.slug)
+        alternativesLinks: alternativesLinksFor(tool.slug),
+        // /best/ collections that list this tool, from the same configs that build those pages.
+        bestLinks: landingLinksFor(tool.slug)
     };
 };
 

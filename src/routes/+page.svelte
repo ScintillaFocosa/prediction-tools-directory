@@ -28,7 +28,7 @@
     <title>Prediction Market Directory | Best Tools & Platforms</title>
     <meta
         name="description"
-        content="Discover the best prediction market tools, platforms, and analytics. Compare top services like Polymarket, Kalshi, and specialized analytics dashboards."
+        content="Open directory of prediction market tools: aggregators, analytics, bots and terminals for Polymarket and Kalshi. Compare odds and find the right tool."
     />
     <link rel="canonical" href="https://predictiontools.directory/" />
 
