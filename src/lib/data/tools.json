@@ -7707,7 +7707,7 @@
       "Paper and Live Execution"
     ]
   },
-      {
+  {
     "id": "btcast",
     "name": "BTCast",
     "slug": "btcast",
@@ -7715,12 +7715,10 @@
     "description": "BTCast is a real-time web companion built specifically for Kalshi's 15-minute Bitcoin Up/Down contracts. Every 15 seconds, it tracks live spot price against the open Kalshi target, projects where the window is likely to settle, compares the forecast against live Kalshi book odds, and plays clear audio alerts when entry, upgrade, caution, or exit signals fire. Includes a display-only 15-minute ETH cross-check and a private member chat on Whop.",
     "category": "Analysis Tools",
     "url": "https://btcast.app",
-    "xUrl": "https://x.com/BTCastapp",
-    "xHandle": "@BTCastapp",
+    "xUrl": "https://btcast.app",
     "websiteName": "BTCast",
     "tags": [
       "15-Minute Contracts",
-      "15-Minute Markets",
       "Alerts",
       "Analytics",
       "Bitcoin",
