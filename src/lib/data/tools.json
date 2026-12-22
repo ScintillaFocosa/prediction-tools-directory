@@ -7706,5 +7706,45 @@
       "Backtesting",
       "Paper and Live Execution"
     ]
+  },
+      {
+    "id": "btcast",
+    "name": "BTCast",
+    "slug": "btcast",
+    "shortDescription": "Live 15-minute Bitcoin Up/Down companion for Kalshi with forward settlement projections, audio callouts, and an ETH direction check.",
+    "description": "BTCast is a real-time web companion built specifically for Kalshi's 15-minute Bitcoin Up/Down contracts. Every 15 seconds, it tracks live spot price against the open Kalshi target, projects where the window is likely to settle, compares the forecast against live Kalshi book odds, and plays clear audio alerts when entry, upgrade, caution, or exit signals fire. Includes a display-only 15-minute ETH cross-check and a private member chat on Whop.",
+    "category": "Analysis Tools",
+    "url": "https://btcast.app",
+    "xUrl": "https://x.com/BTCastapp",
+    "xHandle": "@BTCastapp",
+    "websiteName": "BTCast",
+    "tags": [
+      "15-Minute Contracts",
+      "15-Minute Markets",
+      "Alerts",
+      "Analytics",
+      "Bitcoin",
+      "Kalshi"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "$29/month with a 3-day free trial, or a $12/week pass via Whop.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-22",
+    "lastVerified": "2026-12-22",
+    "supportedMarkets": [
+      "Kalshi"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "15-Second Live Window Tracking",
+      "Forward Settlement Projections",
+      "Audio Entry and Exit Alerts",
+      "ETH 15-Minute Cross-Check",
+      "Whop Member Chat"
+    ]
   }
 ]
