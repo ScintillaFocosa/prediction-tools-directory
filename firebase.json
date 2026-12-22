@@ -10,12 +10,102 @@
     "redirects": [
       {
         "source": "/category/analytics",
-        "destination": "/category/analysis-tools",
+        "destination": "/category/data-analytics",
         "type": 301
       },
       {
         "source": "/category/analytics/",
-        "destination": "/category/analysis-tools",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/market-intelligence",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/market-intelligence/",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/analysis-tools",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/analysis-tools/",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/information-osint",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/information-osint/",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/information-&-osint",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/information-&-osint/",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/information-%26-osint",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/information-%26-osint/",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/data-&-analytics",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/data-&-analytics/",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/data-%26-analytics",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/data-%26-analytics/",
+        "destination": "/category/data-analytics",
+        "type": 301
+      },
+      {
+        "source": "/category/news-&-signals",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/news-&-signals/",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/news-%26-signals",
+        "destination": "/category/news-signals",
+        "type": 301
+      },
+      {
+        "source": "/category/news-%26-signals/",
+        "destination": "/category/news-signals",
         "type": 301
       },
       {
@@ -46,26 +136,6 @@
       {
         "source": "/category/ai-agents-%26-bots/",
         "destination": "/category/ai-agents-bots",
-        "type": 301
-      },
-      {
-        "source": "/category/information-&-osint",
-        "destination": "/category/information-osint",
-        "type": 301
-      },
-      {
-        "source": "/category/information-&-osint/",
-        "destination": "/category/information-osint",
-        "type": 301
-      },
-      {
-        "source": "/category/information-%26-osint",
-        "destination": "/category/information-osint",
-        "type": 301
-      },
-      {
-        "source": "/category/information-%26-osint/",
-        "destination": "/category/information-osint",
         "type": 301
       },
       {

@@ -43,9 +43,8 @@
             <a href="/category/platforms" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Platforms</a>
             <a href="/category/trading-terminals" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Trading Terminals</a>
             <a href="/category/ai-agents-bots" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">AI Agents & Bots</a>
-            <a href="/category/market-intelligence" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Market Intelligence</a>
-            <a href="/category/analysis-tools" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Analysis Tools</a>
-            <a href="/category/information-osint" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Information & OSINT</a>
+            <a href="/category/data-analytics" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Data & Analytics</a>
+            <a href="/category/news-signals" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">News & Signals</a>
             <a href="/category/infrastructure-apis" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Infrastructure & APIs</a>
           </div>
         </div>

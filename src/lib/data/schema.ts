@@ -2,9 +2,8 @@ export const CATEGORIES = [
 	'Platforms',
 	'Trading Terminals',
 	'AI Agents & Bots',
-	'Market Intelligence',
-	'Analysis Tools',
-	'Information & OSINT',
+	'Data & Analytics',
+	'News & Signals',
 	'Infrastructure & APIs'
 ] as const;
 

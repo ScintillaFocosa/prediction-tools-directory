@@ -2,8 +2,7 @@
     "Platforms": "Discover the best prediction markets for forecasting real-world events. From federally regulated exchanges like Kalshi to decentralized, crypto-native platforms like Polymarket and Limitless, we compare the leading venues for trading event contracts.",
     "Trading Terminals": "Upgrade your execution with professional trading terminals. We index high-performance interfaces designed for speed, liquidity analysis, and advanced order management, giving you a competitive edge over standard web interfaces.",
     "AI Agents & Bots": "Explore the frontier of automated forecasting. From AI-driven quant agents and automated strategy executors to powerful Discord bots like Betmoar, this is where machine learning meets prediction market liquidity.",
-    "Market Intelligence": "Track the 'smart money.' We've curated the best tools for whale tracking, PnL analysis, and trader leaderboards, allowing you to reverse-engineer the strategies of the most profitable forecasters in the ecosystem.",
-    "Analysis Tools": "Maximize your edge with precision analysis. Find the best tools for cross-platform odds comparison, real-time arbitrage alerts, and market efficiency scanners to ensure you're always getting the best price.",
-    "Information & OSINT": "Context is everything. From real-time military tension indicators and geopolitical war rooms to beginner's guides, we index the open-source intelligence (OSINT) tools that provide the data behind the bets.",
+    "Data & Analytics": "Analyze markets with precision. We've curated the best dashboards, wallet and PnL trackers, leaderboards, cross-platform odds aggregators, arbitrage scanners, and quantitative research tools across prediction markets.",
+    "News & Signals": "Stay ahead of market-moving events. From breaking news monitors, OSINT feeds, and industry newsletters to live whale alerts and real-time trade signals, find the tools that surface what moves the odds first.",
     "Infrastructure & APIs": "For the builders. Find the essential infrastructure, data indexers, and API aggregators needed to build the next generation of prediction market applications and analytics dashboards."
 }

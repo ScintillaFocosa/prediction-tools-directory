@@ -40,7 +40,7 @@ Alternatively, you can [Open an Issue](https://github.com/tgel0/prediction-tools
   "slug": "tool-slug",
   "shortDescription": "One-line summary for cards (max 120 chars)",
   "description": "2-3 sentence description of the tool",
-  "category": "Platforms | Trading Terminals | AI Agents & Bots | Market Intelligence | Analysis Tools | Information & OSINT | Infrastructure & APIs",
+  "category": "Platforms | Trading Terminals | AI Agents & Bots | Data & Analytics | News & Signals | Infrastructure & APIs",
   "url": "https://...",
   "xUrl": "https://x.com/handle",
   "xHandle": "@handle",

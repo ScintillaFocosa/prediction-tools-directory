@@ -308,7 +308,7 @@
         "slug": "pizzint-watch",
         "shortDescription": "Real-Time Military Tension Indicator.",
         "description": "PizzINT.watch (PizzINT Watch), the Pentagon Pizza Index, tracks real-time pizza shop popularity around the Pentagon as an unconventional OSINT indicator of military activity. Monitor the Pizza DEFCON level and discover when unusual activity might be brewing.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://www.pizzint.watch",
         "xUrl": "https://x.com/pizzintwatch",
         "tags": [
@@ -343,7 +343,7 @@
         "slug": "prediction-hunt",
         "shortDescription": "Compare Odds Across Every Platform.",
         "description": "Formerly Prediction Hunt and now part of Genius Sports (NYSE: GENI). Compare prediction market odds across Kalshi, Polymarket, PredictIt, and ProphetX. Live arbitrage alerts and cross-platform price comparison. It also covers Underdog.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://prediction.com",
         "xUrl": "https://x.com/predictioncom",
         "tags": [
@@ -385,7 +385,7 @@
         "slug": "probex",
         "shortDescription": "Real-time prediction markets intelligence with AI-powered news analysis.",
         "description": "An intelligence dashboard that tracks live odds from Kalshi and Polymarket, enhanced with AI-powered news analysis to provide context for market movements.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://probex.markets",
         "xUrl": "https://x.com/ProbabilityEx",
         "tags": [
@@ -421,7 +421,7 @@
         "slug": "predictshark",
         "shortDescription": "Real-time insights into Polymarket trading activity.",
         "description": "PredictShark (Predict Shark Analytics) gives real-time insights into Polymarket trading activity, market trends, and trader performance.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://predictshark.io",
         "xUrl": "https://x.com/predictshark",
         "tags": [
@@ -456,7 +456,7 @@
         "slug": "polysights",
         "shortDescription": "Intelligence layer for Polymarket traders: analytics, insider finder and a terminal.",
         "description": "Polysights is an intelligence layer for Polymarket traders: a markets browser, trader analytics with PnL, drawdown, calendar, win-rate and category breakdowns, an Insider Finder that traces which wallets were early to a market, a research section and a trading terminal, all behind one account.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://polysights.xyz",
         "xUrl": "https://x.com/Polysights",
         "tags": [
@@ -492,7 +492,7 @@
         "slug": "polyfactual",
         "shortDescription": "AI-Powered Prediction Market Research.",
         "description": "Premium interactive webapp for deep research on prediction markets.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://polyfactual.com",
         "xUrl": "https://x.com/polyfactual",
         "tags": [
@@ -717,7 +717,7 @@
         "slug": "polydata",
         "shortDescription": "Advanced analytics dashboard for Polymarket volume, OI, and leaderboards.",
         "description": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://www.polydata.org",
         "xUrl": "https://x.com/polydataHQ",
         "tags": [
@@ -753,7 +753,7 @@
         "slug": "fireplace",
         "shortDescription": "Social prediction market aggregator turning news into betting opportunities.",
         "description": "A social-first prediction market aggregator that allows users to bet on headlines and engage with friends. It aggregates markets from various platforms like Polymarket, offering a unified and social betting experience.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://fireplace.gg",
         "xUrl": "https://x.com/fireplacegg",
         "tags": [
@@ -861,7 +861,7 @@
         "slug": "kalshinomics",
         "shortDescription": "Prediction Markets, Simplified.",
         "description": "Real-time prediction market data, analytics, and trading insights. Track market trends, analyze trading patterns, and make informed decisions on Kalshi markets.",
-        "category": "Information & OSINT",
+        "category": "Data & Analytics",
         "url": "https://kalshinomics.com",
         "xUrl": "https://x.com/Kalshinomics",
         "tags": [
@@ -897,7 +897,7 @@
         "slug": "betonwars",
         "shortDescription": "The World's First Online War Room.",
         "description": "Real-time OSINT from 280+ sources in 15+ languages. Track wars, trade predictions, follow insiders. Where information becomes profit. Join the War Room where smart money bets on geopolitics.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://www.betonwars.fun",
         "xUrl": "https://x.com/BetOnWars",
         "tags": [
@@ -934,7 +934,7 @@
         "slug": "arbbets",
         "shortDescription": "Prediction Markets Arbitrage & Positive EV Plays.",
         "description": "Prediction markets arbitrage finder. Find arbitrage opportunities across Polymarket, Kalshi, and Opinion prediction markets with API and data.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://getarbitragebets.com",
         "xUrl": "https://x.com/ArbBets20",
         "tags": [
@@ -971,7 +971,7 @@
         "slug": "kiyotaka",
         "shortDescription": "Charting and market data platform for stocks, crypto, forex and prediction markets.",
         "description": "OpenMarket, formerly Kiyotaka, is a charting and market data platform that puts stocks, crypto, futures, options, forex and prediction markets on one live canvas, with AI-assisted tools for building custom indicators.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://openmarket.xyz",
         "xUrl": "https://x.com/openmarket_xyz",
         "tags": [
@@ -1006,7 +1006,7 @@
         "slug": "oddpool",
         "shortDescription": "Compare Kalshi & Polymarket Odds in Real Time.",
         "description": "Compare real-time odds across Kalshi and Polymarket. Track prediction market prices, find arbitrage opportunities, and follow whale trades on every events.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://www.oddpool.com",
         "xUrl": "https://x.com/oddpool_alerts",
         "tags": [
@@ -1465,7 +1465,7 @@
         "slug": "parsec",
         "shortDescription": "Advanced analytics and AI assistant for Polymarket. SHUT DOWN February 2026.",
         "description": "Advanced Polymarket search and analytics with filters, summaries, and an AI assistant. NOTE: Parsec shut down operations in February 2026 after five years. The platform is no longer available. As of 4 December 2026, parsec.fi returns a Cloudflare bot challenge (HTTP 403, \"Just a moment...\") rather than a product page, which matches an abandoned or recycled host, not a live platform.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://parsec.fi",
         "xUrl": "https://x.com/parsec_finance",
         "tags": [
@@ -1502,7 +1502,7 @@
         "slug": "hashdive",
         "shortDescription": "Powerful Polymarket Analytics platform.",
         "description": "Hashdive is a powerful Polymarket Analytics platform for deep market and wallet analytics including PnL, positions, scoring, and trends. Hashdive is now part of Unusual Predictions, the prediction-market product from Unusual Whales.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://hashdive.com",
         "xUrl": "https://x.com/hash_dive",
         "tags": [
@@ -1538,7 +1538,7 @@
         "slug": "predicting-top",
         "shortDescription": "Top Polymarket & Kalshi Traders Leaderboard.",
         "description": "Track the top prediction market traders on a live leaderboard. Compare real-time P&L performance, profit stats, and trading activity from Polymarket and Kalshi's best traders. Find top traders and their wallet addresses.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://predicting.top",
         "xUrl": "https://x.com/predictingtop",
         "tags": [
@@ -1612,7 +1612,7 @@
         "slug": "predictfolio",
         "shortDescription": "Polymarket Analytics by PredictFolio.",
         "description": "Discover top Polymarket traders, monitor real-time PnL, and benchmark your performance with PredictFolio's dashboards and editorial coverage.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "http://predictfolio.com",
         "xUrl": "https://x.com/PredictFolio",
         "tags": [
@@ -1691,7 +1691,7 @@
         "slug": "brosonpm",
         "shortDescription": "Polymarket Track & Copy.",
         "description": "Track and copy large Polymarket prediction market trades in real-time. See what the whales are betting on. Lightweight tracker that surfaces trades, win rates, and whale-style wallet stats.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://brosonpm.trade",
         "xUrl": "https://x.com/BrosOnPM",
         "tags": [
@@ -1763,7 +1763,7 @@
         "slug": "adjacent-news",
         "shortDescription": "Index and benchmark provider for prediction markets and event contracts, with a public JSON API and MCP tools.",
         "description": "Adjacent builds rules-based indices and reference rates for political prediction markets and event contracts, quoted on a 50-150 scale where 100 is a 50/50 race and the value minus 50 is the implied win probability, with total-return indices on a base-100 scale. Methodology is published per index, and the same data is served without authentication from a CORS-open JSON API at 15-minute delay and as MCP tools; every index and methodology page is available as markdown on request.",
-        "category": "Information & OSINT",
+        "category": "Data & Analytics",
         "url": "https://adjacent.markets",
         "xUrl": "https://x.com/AdjacentMarkets",
         "tags": [
@@ -1804,7 +1804,7 @@
         "slug": "forcazt",
         "shortDescription": "Next-gen Prediction Market Platform.",
         "description": "Next-gen Prediction Market Platform. Prediction-market analytics and aggregation layer with routing and data pipelines.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://forcazt.xyz",
         "xUrl": "https://x.com/forcazt_xyz",
         "tags": [
@@ -1882,7 +1882,7 @@
         "slug": "matchr",
         "shortDescription": "Cross-Platform Prediction Markets. SHUT DOWN.",
         "description": "Search and compare prediction markets across Polymarket and Kalshi. Find matched markets, compare odds, and track prices in real-time. NOTE: Matchr appears to be shut down as of April 2026 (HTTP 402).",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://matchr.xyz",
         "xUrl": "https://x.com/matchrxyz",
         "tags": [
@@ -1919,7 +1919,7 @@
         "slug": "polyscalping",
         "shortDescription": "Track scalping opportunities, spreads, and market data.",
         "description": "Track scalping opportunities, spreads, and market data on Polymarket in real-time with alerts and ROI calculators.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://polyscalping.org",
         "xUrl": "https://x.com/PolyScalping",
         "tags": [
@@ -2024,7 +2024,7 @@
         "slug": "nevua-markets",
         "shortDescription": "Prediction Markets Watchlists and Alerts.",
         "description": "Create Prediction Markets watchlists and get real-time alerts in Telegram, Discord, via Webhook, and more.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://nevua.markets",
         "xUrl": "https://x.com/NevuaMarkets",
         "tags": [
@@ -2135,7 +2135,7 @@
         "slug": "markium",
         "shortDescription": "Data analytics and trading platform for prediction markets.",
         "description": "Comprehensive data analytics and trading platform for prediction markets that provides market aggregation, wallet analytics, leaderboards, and watchlist alerts.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://markiumpro.com",
         "xUrl": "https://x.com/markiumpro",
         "tags": [
@@ -2172,7 +2172,7 @@
         "slug": "prediedge",
         "shortDescription": "Professional Polymarket Intelligence.",
         "description": "PrediEdge - Professional Polymarket intelligence. Track whale trades, unusual activity, and market movements before they happen.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://prediedge.com",
         "xUrl": "https://x.com/prediedge",
         "tags": [
@@ -2242,7 +2242,7 @@
         "slug": "polynoob",
         "shortDescription": "The Ultimate Guide to Polymarket and Beyond.",
         "description": "PolyNoob is the ultimate guide to Polymarket and prediction markets. Discover glossaries, strategies, definitions, and news updates.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://polynoob.com",
         "xUrl": "https://x.com/Polynoob_",
         "tags": [
@@ -2278,7 +2278,7 @@
         "slug": "tonyblairxbt",
         "shortDescription": "Technical analysis of big trades.",
         "description": "Breaks down the tape and explains the technical side of the big trades.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://x.com/tonyblairxbt",
         "xUrl": "https://x.com/tonyblairxbt",
         "tags": [
@@ -2853,7 +2853,7 @@
         "slug": "polywise",
         "shortDescription": "Free Duolingo-style learning game for prediction markets.",
         "description": "A free, game-like course that teaches beginners how prediction markets work: reading prices as probabilities, judging edge and expected value, understanding fees and resolution criteria — built on case studies from real Polymarket markets. Includes a free payout/edge calculator and a 40-term plain-English glossary. Browser-based, no account or deposit required.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://polywise.tyki.app",
         "xUrl": "https://polywise.tyki.app",
         "tags": [
@@ -2890,7 +2890,7 @@
         "slug": "polymaster",
         "shortDescription": "Prediction market intelligence platform with on-chain analytics and copy trading.",
         "description": "PolyMaster is a prediction market intelligence platform built for Polymarket. It combines transparent on-chain analytics, trader evaluation, and automated copy execution to help users identify repeatable trading skill, not just historical profitability. By providing deeper context beyond leaderboard rankings, PolyMaster helps traders make more informed decisions and is currently free to use.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://polymasterbot.com",
         "xUrl": "https://x.com/PolyMasterHQ",
         "tags": [
@@ -2963,7 +2963,7 @@
         "slug": "alphascope",
         "shortDescription": "AI-powered prediction market research workspace for traders and researchers.",
         "description": "Alphascope is an AI-powered prediction market research workspace for traders and researchers. It combines live odds, AI forecasts, news-impact analysis, alerts, and cross-platform context across Polymarket, Kalshi, Manifold, and Opinion.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://www.alphascope.app/",
         "xUrl": "https://x.com/xalphascope",
         "tags": [
@@ -3004,7 +3004,7 @@
         "slug": "polymarket-pulse",
         "shortDescription": "Observe-only intelligence layer for Polymarket with Telegram alerts.",
         "description": "Polymarket Pulse is an observe-only intelligence layer for Polymarket. It surfaces live market movers, personal watchlists, quality-gated threshold alerts, and Trader Follow notifications in Telegram without wallet connection, custody, or trade execution.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://polymarketpulse.app/telegram-bot",
         "xUrl": "https://polymarketpulse.app",
         "tags": [
@@ -3040,7 +3040,7 @@
         "slug": "polytrace",
         "shortDescription": "Research tracked $1K+ Polymarket fills with market context, wallet evidence, and explicit coverage.",
         "description": "PolyTrace organizes a tracked subset of public Polymarket fills worth $1K+ and links them to market and proxy-wallet evidence. It publishes live activity, Outcome-level signals, wallet performance context, weekly reports, and an optional Chrome extension while stating coverage and freshness limits explicitly.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://polytrace.app/polymarket-whale-tracker",
         "xUrl": "https://x.com/PolyTraceHQ",
         "xHandle": "@PolyTraceHQ",
@@ -3084,7 +3084,7 @@
         "slug": "predictions-io",
         "shortDescription": "Cross-venue analytics comparing Kalshi and Polymarket odds in topic-based lobbies.",
         "description": "Predictions.io is a cross-venue prediction-market analytics platform that groups markets from Kalshi and Polymarket into topic-based lobbies so the same question can be compared side by side. It adds whale-trade tracking, an odds converter, and a fee calculator, plus a public API for developers. Predictions.io does not hold funds or execute trades.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://predictions.io",
         "xUrl": "https://x.com/predictions__io",
         "xHandle": "@predictions__io",
@@ -3125,7 +3125,7 @@
         "slug": "overround",
         "shortDescription": "Ranks Polymarket wallets by skill-adjusted accuracy instead of profit.",
         "description": "Grades any public Polymarket wallet on the prices it actually paid, collapsing correlated markets into independent events and shrinking small samples toward category baselines. A free checker returns one of three verdicts on whether a record is distinguishable from luck, and every alert the service has sent is graded in public afterwards, losses included.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://www.overround.pro",
         "xUrl": "https://x.com/OverroundPro",
         "xHandle": "@OverroundPro",
@@ -3165,7 +3165,7 @@
         "slug": "clstr-news",
         "shortDescription": "News, not noise: 100k+ articles/day deduplicated into situations with timelines. Free, no key.",
         "description": "CLSTR reads 100,000+ articles a day from 40,000+ sources in 170+ countries and deduplicates them into single events, then links related events into ongoing situations with a maintained summary and a full timeline. An agent can answer what has happened over the last six weeks, not just what a single headline says right now.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://clstr.news/",
         "xUrl": "https://x.com/clstr_news",
         "tags": [
@@ -3202,7 +3202,7 @@
         "slug": "conviction-lens",
         "shortDescription": "Reconstructs public Polymarket wallet histories with verified PnL, win rate, drawdown and position detail.",
         "description": "Conviction Lens reconstructs complete public Polymarket wallet histories so traders can compare verified PnL, profit factor, win rate, drawdown, open positions and return concentration. Every published profile passes completeness and reconciliation checks. It does not connect to wallets, execute trades or recommend positions.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://convictionlens.com",
         "xUrl": "https://x.com/convictionlens",
         "tags": [
@@ -3240,7 +3240,7 @@
         "slug": "prediction-bubbles",
         "shortDescription": "Live Polymarket and Kalshi odds on one board, sized by volume - see where the venues disagree.",
         "description": "Live odds from Polymarket and Kalshi on one board, sized by volume and colored by probability. The one place you can see where the two venues disagree. Free, no signup, with an embeddable widget and a public JSON feed.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://predictionbubbles.net",
         "xUrl": "https://x.com/predictionbubbl",
         "tags": [
@@ -3278,7 +3278,7 @@
         "slug": "polyrama",
         "shortDescription": "Real-time Polymarket and Kalshi terminal: live odds, wallet analytics, signals, backtests and an MCP server.",
         "description": "Polyrama is a real-time prediction-market terminal for Polymarket and Kalshi. It combines live odds, cross-venue market search, public-wallet analytics, trader leaderboards, whale and mispricing signals, historical backtests, REST API access, and an open-source MCP server for AI agents.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://polyrama.io",
         "xUrl": "https://polyrama.io",
         "tags": [
@@ -3358,7 +3358,7 @@
         "slug": "polyscope",
         "shortDescription": "Polymarket analytics: find profitable wallets, track smart money and compare trader performance.",
         "description": "PolyScope is an analytics and research platform for Polymarket traders. It helps users discover profitable wallets, track smart money activity, compare trader performance across categories such as politics, sports, and crypto, and study market behavior using on-chain data. PolyScope also publishes research, guides, and data-driven insights designed to make prediction markets easier to analyze and understand.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://polyscope.pro/smart-money/",
         "xUrl": "https://x.com/AbelNFTs",
         "tags": [
@@ -3395,7 +3395,7 @@
         "slug": "vultax",
         "shortDescription": "Independent prediction-market research desk with a terminal, regulation tracker and wallet comparison.",
         "description": "Vultax is an independent research desk for prediction markets and crypto: research notes, a published track record, a data archive and a methodology page, plus regulation tracked by country and US state, a lawsuit tracker and a \"legal in my country?\" lookup. A terminal adds trader analytics, backtesting and market-integrity checks for wash trading and spoofing. Trader Radar, its wallet comparison, lines up public Polymarket wallets on up to eight measured axes, shows the underlying figures and omits unmeasured axes rather than scoring them zero.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://vultax.com/",
         "xUrl": "https://x.com/VultaxHQ",
         "tags": [
@@ -3546,7 +3546,7 @@
         "slug": "glypse",
         "shortDescription": "AI analytics for prediction markets: the story behind the odds before you pick a side.",
         "description": "Glypse is an AI-powered prediction market analytics and research platform. It gives you the story behind the odds before you pick a side, helping you find an angle on a market and follow it as the story develops.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://glypse.ai",
         "xUrl": "https://x.com/GlypseAI",
         "tags": [
@@ -3710,7 +3710,7 @@
         "slug": "mktgap",
         "shortDescription": "Measures price gaps across Polymarket, Kalshi, PredictIt, Limitless and Gemini after trading fees.",
         "description": "MKTGAP compares the price of the same event on Polymarket, Kalshi, PredictIt, Limitless and Gemini Predictions, then measures how much of the difference survives each platform's trading fees using the official fee formulas (Kalshi fee schedule dated 7 July 2026, Polymarket fee documentation verified 23 September 2026). Free tools include a cross-platform fee calculator, platform guides on fees and eligibility by country, a Kalshi vs Polymarket comparison, a glossary and a published methodology. Public pages show prices with a five-minute delay. MKTGAP does not execute trades.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://mktgap.com",
         "xUrl": "https://x.com/mktgapcom",
         "tags": [
@@ -3752,7 +3752,7 @@
         "slug": "strikeping",
         "shortDescription": "Public BTC 15-minute shadow record on Kalshi contracts, plus a separate BTC/ETH/SOL spot-alert membership.",
         "description": "StrikePing publishes a public shadow record for Kalshi's 15-minute BTC contracts: prospective estimates, abstentions and skipped decisions are mapped to real KXBTC15M contracts and graded against official outcomes, with early calls and later updates recorded separately. Estimates use an independent Coinbase spot proxy rather than Kalshi's settlement benchmark, and the operator states the collection is still undergoing reliability validation, with historical gaps and rate-limit interruptions visible; the record does not establish profitable trading. A separate $29/month membership delivers BTC, ETH and SOL spot alerts via private Telegram, the web and optional email — it does not include contract alerts or trade execution. Operated by CurrentIQ LLC.",
-        "category": "Analysis Tools",
+        "category": "News & Signals",
         "url": "https://strikeping.com",
         "xUrl": "https://strikeping.com",
         "tags": [
@@ -3800,7 +3800,7 @@
         "slug": "polyedge",
         "shortDescription": "Streams pending Polymarket trades from the Polygon mempool, with an on-chain analytics API.",
         "description": "PolyEdge streams pending Polymarket trades from the Polygon mempool before they are included in a block, and provides an on-chain analytics API for trade-by-trade attribution, smart-money tracking and realised P&L. Delivery is server-sent events rather than polling. Aimed at copy-trading bots, traders and prediction market builders; a free tier sits alongside Starter, Individual and Builder plans.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://polyedge.dev",
         "xUrl": "https://x.com/PolyEdgeDev",
         "tags": [
@@ -3885,7 +3885,7 @@
         "slug": "thinblimp",
         "shortDescription": "Puts Kalshi and Polymarket prices in cents beside de-vigged sportsbook odds, with the cross-venue gap.",
         "description": "ThinBlimp normalises prices across prediction markets and sportsbooks onto one 0-100 scale in cents, with the American odds alongside: Kalshi and Polymarket beside DraftKings, FanDuel and Pinnacle, the books de-vigged to a no-vig line, and the cross-venue gap shown per game. In-play markets stream off the exchange sockets - the operator cites roughly a second of latency and no polling - while long-dated politics runs from tonight's slate out to multi-year horizons (the site shows the 2028 presidential field). Connecting an account marks your own positions on the rows you hold and consolidates P&L and exposure across venues. Read-only by construction: it places no trades and holds no funds. The terminal is free; Pro covers history, watchlists and alerts.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://thinblimp.com",
         "xUrl": "https://x.com/ThinBlimp",
         "tags": [
@@ -3927,7 +3927,7 @@
         "slug": "predictionmarket-tools",
         "shortDescription": "Free Polymarket and Kalshi tool directory, comparisons, calculators, and guides.",
         "description": "Find Polymarket and Kalshi tools by category and compare platforms. Includes payout and odds calculators, API guides, and a runnable paper trading bot tutorial. The site does not place trades.",
-        "category": "Information & OSINT",
+        "category": "Data & Analytics",
         "url": "https://www.predictionmarket.tools/",
         "xUrl": "https://x.com/SimiStern",
         "websiteName": "PredictionMarket.tools",
@@ -4409,7 +4409,7 @@
         "slug": "ticktilt",
         "shortDescription": "Live lean signals for Kalshi's 15-minute BTC, ETH, XRP and SOL Up/Down rounds.",
         "description": "TickTilt shows a live read on which way Kalshi's 15-minute BTC, ETH, XRP and SOL Up/Down rounds are leaning, coloured by how often similar setups finished each way, with a scorecard of the last 48 BTC rounds and a by-lead-size view of whether the leader holds. Its guides explain how a round settles — Kalshi averages the final 60 seconds on the CF Benchmarks real-time index and ties go Up — so a late spike only counts partly. It is a live read only: no account, no orders, and no affiliation with Kalshi beyond plain links to the venue.",
-        "category": "Analysis Tools",
+        "category": "News & Signals",
         "url": "https://ticktilt.com",
         "xUrl": "https://ticktilt.com",
         "tags": [
@@ -4445,7 +4445,7 @@
         "slug": "print-watch",
         "shortDescription": "Pre-release odds boards for CPI, jobs and FOMC, with a record of what markets priced.",
         "description": "Print Watch puts the odds board for each macro release in one place before the number lands — CPI, non-farm payrolls and the FOMC decision — with Kalshi and Polymarket prices side by side and CME FedWatch alongside the rate decision. After the release it keeps a page per print showing what the markets priced against what actually printed, an accuracy record by series, and a calendar of what is coming. Free and no account; the only email is an optional weekly note.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://getprintwatch.com",
         "xUrl": "https://getprintwatch.com",
         "tags": [
@@ -4557,7 +4557,7 @@
         "slug": "orcalayer",
         "shortDescription": "Data layer over Polymarket: wallet lookup, whale analytics and smart-money alerts.",
         "description": "OrcaLayer is a data layer over Polymarket. Look up any Polygon wallet and read its positions and results without connecting anything, then move to whale, leaderboard and trader-comparison views built on 1.5 billion indexed fills and 200,000 tracked wallets. Sonar raises real-time alerts when a tracked wallet enters, adds to or unwinds a position, with farmer filtering and NegRisk correction, and esports and weather views sit alongside the core analytics. The same data is available through a REST API, and wallet lookup needs no account.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://orcalayer.com",
         "xUrl": "https://x.com/orcalayer",
         "tags": [
@@ -4632,7 +4632,7 @@
         "slug": "0xinsider",
         "shortDescription": "Polymarket sports and esports desk that grades wallets and follows the profitable money.",
         "description": "0xInsider reads Polymarket's sports and esports markets through the wallets rather than the odds: wallets are graded S to F on settled profit, and each game shows which side the profitable ones hold. It publishes a daily pick with a public record, a feed of trades over $10,000 as they fill, a flag list for unusual trades, and a sharp-money-flow figure for both sides. A free account gets one pick and one alert a day; Pro is $99 a month for the full trade feed.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://0xinsider.com",
         "xUrl": "https://x.com/0xinsiderdotcom",
         "tags": [
@@ -4792,7 +4792,7 @@
         "slug": "dissonance",
         "shortDescription": "Cross-venue prediction-market signals and data.",
         "description": "Dissonance compares prices on the same event across Polymarket, Kalshi and other venues. It publishes real-time public alerts on Telegram, and Pro adds the full live feed of modeled signals.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://dissonance.fi",
         "xUrl": "https://x.com/DissonanceFi",
         "tags": [
@@ -4833,7 +4833,7 @@
         "slug": "prognosx",
         "shortDescription": "Polymarket sports terminal: whale grades, form and head-to-head, plus a public picks record.",
         "description": "PrognosX is a sports terminal for Polymarket. It tracks every trade of $1,000 or more, grades the wallets behind them, and sets that flow against match stats, team form and head-to-head records for each fixture. Daily picks are kept on a public record that includes the losses, and a published write-up explains how the model was tested. The site states that it is for adults and that it is analytics rather than betting advice.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://prognosx.com",
         "xUrl": "https://x.com/Prognos_X",
         "tags": [
@@ -4871,7 +4871,7 @@
         "slug": "polymarketbot",
         "shortDescription": "Read-only research for Polymarket questions, saved as timestamped decision receipts.",
         "description": "PolyMarketBot researches a Polymarket question and returns the evidence behind it, an estimated probability and the risks, then saves the answer as a timestamped decision receipt. A polysport workflow applies the same process to sports markets. It is read-only: no orders are placed, and the site states it is not affiliated with or endorsed by Polymarket and that forecasts do not guarantee outcomes. An account is required and the free tier covers three analyses.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://polymarketbot.org",
         "xUrl": "https://polymarketbot.org",
         "tags": [
@@ -5096,7 +5096,7 @@
         "slug": "neuportal-forecast-experiment",
         "shortDescription": "Public AI forecasts on Polymarket questions, timestamped in Bitcoin and scored against the market.",
         "description": "A public forecast experiment from NeuPortal. AI probabilities on Polymarket questions are fixed in advance, timestamped in Bitcoin through OpenTimestamps, and scored against the market price with the Brier score. The journal is open, misses included. It is a forecast record, not a trading bot.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://neuportal.ai/experiment",
         "xUrl": "https://x.com/neuportal_ai",
         "tags": [
@@ -5173,7 +5173,7 @@
         "slug": "poly-helper",
         "shortDescription": "Chrome and Brave extension that layers crypto, sports and market context onto Polymarket.",
         "description": "Poly Helper is a browser extension for Chrome and Brave that adds context panels to Polymarket without leaving the page: live crypto prices with ATH distance, ETF flows and derivatives, a pre-market panel for token-launch and FDV markets, an X feed filtered to the market being read, and top-holder PnL. It carries Polymarket's Builders badge, and the extension itself is free.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://polyhelper.io",
         "xUrl": "https://x.com/Poly_Helper",
         "tags": [
@@ -5247,7 +5247,7 @@
         "slug": "virgil",
         "shortDescription": "Makes Polymarket's public trade record readable, on the web and iPhone.",
         "description": "Every Polymarket fill is already public but hard to read, and Virgil turns that record into something followable: who bought, how much and at what price, split into whales, traders, your own edge and a live pulse. It covers Polymarket and Kalshi, ships as an iPhone app alongside the web product, and keeps a free tier with a 7-day trial of Virgil PRO.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://www.virgilterminal.com/",
         "xUrl": "https://x.com/virgilmarkets",
         "tags": [
@@ -5286,7 +5286,7 @@
         "slug": "polytrackers",
         "shortDescription": "Polymarket whale alerts, copy trading and paper trading with virtual funds.",
         "description": "PolyTrackers follows large Polymarket positions in real time and lets you test a strategy before committing: paper trading runs on $10,000 of virtual funds against live markets, while the paid path copies the wallets you choose with real capital. Anomaly detection, market browsing and an API sit alongside, and the site states plainly that it is not affiliated with Polymarket.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://polytrackers.com",
         "xUrl": "https://x.com/polytrackers",
         "tags": [
@@ -5324,7 +5324,7 @@
         "slug": "pmwallets",
         "shortDescription": "Polymarket leaderboard and smart-money tracker with a win-rate confidence floor.",
         "description": "PMWallets ranks Polymarket wallets on what they actually won rather than raw volume, then filters them by activity, realised PnL, maker or taker style, fill size and category. Its win-rate filter uses the lower bound of a 95% interval instead of the headline percentage, so three wins from three does not clear a 60% floor, and breakeven and dust positions are excluded from the count. Signals, a personal feed and a documented API sit alongside the leaderboard.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://pmwallets.com",
         "xUrl": "https://x.com/pmwallets",
         "tags": [
@@ -5441,7 +5441,7 @@
         "slug": "chironus",
         "shortDescription": "Prediction-market research toolkit: scanner, category pages, paper trading and case studies.",
         "description": "Chironus is built around process rather than signals: a market scanner sorted by category, explainers and a glossary, a paper-trading dashboard to test an approach, and case studies that run popular strategies and publish the results. It covers climate, economics, politics and sport across Kalshi and Polymarket, and is adding a network of verified experts who write up their own methods.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://chironus.com",
         "xUrl": "https://x.com/askchironus",
         "tags": [
@@ -5479,7 +5479,7 @@
         "slug": "lazyedge",
         "shortDescription": "NBA and NFL model prices set against the live market, repriced during play.",
         "description": "LazyEdge prices every NBA and NFL game and shows that number beside the live prediction-market price, then keeps repricing while the game runs: on every play for the NBA and roughly every ten seconds for the NFL. It is a data terminal rather than a sportsbook, and the same numbers reach your own code through an API and an MCP connector. One winner on a slate is free each day, and the weekly NFL pick'em is free to play.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://lazyedge.net",
         "xUrl": "https://x.com/LazyEdgeSports",
         "tags": [
@@ -5519,7 +5519,7 @@
         "slug": "dozor",
         "shortDescription": "Esports arbitrage scanner across 27 bookmakers plus Polymarket and Kalshi.",
         "description": "Dozor scans esports odds for arbitrage between bookmakers and the prediction exchanges: 27 bookmakers alongside Polymarket and Kalshi, more than 35 market types from match winners to round handicaps and kill totals, and a live ROI figure on every price. Calculators for arbitrage, margin, datching, hedging and Kelly sit beside the scanner, and the interface is available in Russian, English, Spanish and Portuguese.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://dozor.bet",
         "xUrl": "https://x.com/dozorbet",
         "tags": [
@@ -5558,7 +5558,7 @@
         "slug": "arbprediction",
         "shortDescription": "Arbitrage terminal scanning Polymarket, Kalshi, Predict.fun and Limitless.",
         "description": "ArbPrediction scans four exchanges in real time and surfaces the price differences that survive each venue's own fees, across Polymarket, Kalshi, Predict.fun and Limitless. It reports live open interest and 24-hour volume across the venues it covers, and the terminal is free to use through the end of 2026 with no card.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://arbprediction.com",
         "xUrl": "https://x.com/arbprediction",
         "tags": [
@@ -5597,7 +5597,7 @@
         "slug": "oxygendelta",
         "shortDescription": "Free arbitrage scanner across Polymarket, Kalshi and three more venues.",
         "description": "Oxygen Delta is a free scanner for price differences between prediction venues. It watches Polymarket, Kalshi, Predict.fun, Opinion and Probable and surfaces the pairs where the same event is quoted at different prices, so an arbitrage can be judged before either leg is taken. The product is a web app with no published price.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://oxygendelta.com",
         "xUrl": "https://x.com/Oxygen_Delta",
         "tags": [
@@ -6039,7 +6039,7 @@
         "slug": "probping",
         "shortDescription": "Polymarket and Kalshi price alerts with a live $5k+ Polymarket whale tape and fee calculator.",
         "description": "Read-only monitoring and real-time price/probability-move alerts for Polymarket and Kalshi via Telegram, Discord, and email. Includes a live $5,000+ Polymarket whale tape, an exact Kalshi quadratic taker-fee and cross-venue spread calculator, and verbatim contract resolution-rule diffs.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://probping.com/",
         "xUrl": "https://x.com/ProbPing",
         "xHandle": "@ProbPing",
@@ -6133,7 +6133,7 @@
         "slug": "polytrxr",
         "shortDescription": "Read-only research terminal for Polymarket US: personal trade history, crypto markets and holdout-tested price patterns.",
         "description": "PolyTRXR is a read-only research and analytics terminal for Polymarket US. A user can connect a verified Polymarket US account with its API Key ID and Secret Key to review their own activity, positions, settlement results and price bands, with the standard allowance covering the latest 1,000 unique trade records. Its research tools use shared public market data: Crypto Markets covers BTC, ETH, SOL and XRP windows, strike ladders and resolved-market calibration, and Pattern Lab tests price bands and timing patterns on later holdout data with sample-size and uncertainty context. It does not place orders, withdraw funds or hold money. The site states it is independent and not affiliated with Polymarket, and the footer names Day One Enterprise LLC.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://polytrxr.com",
         "xUrl": "https://polytrxr.com",
         "tags": [
@@ -6170,7 +6170,7 @@
         "slug": "precision-algorithms",
         "shortDescription": "Read-only research that compares Kalshi and Polymarket prices with model probabilities, with an API and MCP server.",
         "description": "Precision Algorithms is an independent, read-only research service for selected Kalshi and Polymarket markets. Each market card compares the venue price with a Precision model probability, or a labelled sportsbook consensus marked Books, shows the gap in percentage points and names a value side when the gap is at least 3 points; otherwise it reads Hold. Cards link the contract's resolution rules and the source of each reading. A REST Data API and a read-only MCP server expose the same markets, model reads and recorded history to scripts and AI agents. It does not execute orders, hold funds or claim any venue affiliation.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://markets.precisionalgorithms.com",
         "xUrl": "https://x.com/precisionalgo",
         "tags": [
@@ -6213,7 +6213,7 @@
         "slug": "probscout",
         "shortDescription": "AI prediction market analyzer for Polymarket and Kalshi with independent GPT and Claude research.",
         "description": "ProbScout is a read-only prediction market research workspace for Polymarket and Kalshi. It compares independent GPT and Claude probability estimates with market prices, contract resolution rules and available evidence, subject to plan and source availability. Users can browse a limited market catalog and study public Polymarket wallet activity and virtual paper copying; the service does not execute real trades or hold funds.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://probscout.com/",
         "xUrl": "https://x.com/ProbScout",
         "tags": [
@@ -6269,7 +6269,7 @@
         "slug": "polymarket-analytics",
         "shortDescription": "Free data site for Polymarket: trader leaderboards, whale and insider-sized trades, historical prices, open interest and volume.",
         "description": "Polymarket Analytics is a data and analytics site for Polymarket. It tracks whale wallets and insider-sized trades, ranks traders by profit and loss, shows historical price data for any market, and reports open interest and volume across events. Free accounts get the full market analytics and trader leaderboards with a limit of 7 favourites per type (markets, traders, tags, creators); the Premium plan lifts the limits and adds saved views, priority data refresh and portfolio tracking. The X account bio says it is supported by Polymarket.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://polymarketanalytics.com",
         "xUrl": "https://x.com/poly_data",
         "tags": [
@@ -6463,7 +6463,7 @@
         "slug": "unusual-predictions",
         "shortDescription": "Unusual Whales product that flags unusual trades, smart money and whale activity on Polymarket.",
         "description": "Unusual Predictions is the prediction-market product from Unusual Whales. It applies the flow-analysis approach the company uses for options to Polymarket: the largest trades as they happen, the traders with the best records and what they hold, and markets with unusual volume, across politics, economics, sports and world events. Paid plans add alerts for potentially informed trading, complete smart-money tracking and every whale-trade notification.",
-        "category": "Market Intelligence",
+        "category": "News & Signals",
         "url": "https://unusualwhales.com/predictions",
         "xUrl": "https://x.com/unusual_whales",
         "tags": [
@@ -6545,7 +6545,7 @@
         "slug": "prediction-news",
         "shortDescription": "News site and weekday daily brief covering prediction market regulation, legal fights, deals and trends.",
         "description": "Prediction News is a news site for the prediction markets industry covering legal and regulatory developments, market trends, trading strategies and deals. It aggregates coverage from newswires, industry outlets, regulator feeds and forecasting newsletters, clusters stories on the same event, credits the publisher that first reported each one, and adds a one-line \"Why this matters\" summary that it says is generated with AI under source-grounding rules. A weekday Daily Brief newsletter lists what broke overnight, why it matters and upcoming hearings, comment periods and court dates.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://predictionnews.com",
         "xUrl": "https://x.com/PredictionNews_",
         "tags": [
@@ -6583,7 +6583,7 @@
         "slug": "the-oracle-by-polymarket",
         "shortDescription": "Polymarket's official newsletter: interviews, market analysis and features viewing world events through prediction markets.",
         "description": "The Oracle is Polymarket's first news product, a Substack newsletter that combs through markets on Polymarket to surface news insights people may have missed and compares pundit judgement with what traders price. The archive mixes interviews with traders and market specialists, market analysis and ecosystem features. It is first-party content published by Polymarket.",
-        "category": "Information & OSINT",
+        "category": "News & Signals",
         "url": "https://news.polymarket.com",
         "xUrl": "https://x.com/Polymarket",
         "tags": [
@@ -6619,7 +6619,7 @@
         "slug": "jon-becker-prediction-market-analysis",
         "shortDescription": "Open-source framework and large public Polymarket and Kalshi market and trade dataset, with indexers and analysis scripts.",
         "description": "An open-source Python framework by Jon Becker for collecting and analysing prediction market data, including what the README calls the largest publicly available dataset of Polymarket and Kalshi market and trade data. It provides indexers that collect market metadata and trade history through APIs and the blockchain, Parquet-based storage with resumable progress, and an extensible analysis-script framework that writes figures and statistics as PNG, PDF, CSV and JSON. A pre-collected dataset (about 36 GiB compressed) can be downloaded with make setup. MIT licensed; the project homepage links to related market-microstructure research.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://github.com/Jon-Becker/prediction-market-analysis",
         "xUrl": "https://github.com/Jon-Becker/prediction-market-analysis",
         "tags": [
@@ -6665,7 +6665,7 @@
         "slug": "kalshi-research",
         "shortDescription": "Kalshi's research arm publishing papers on prediction market calibration, microstructure and accuracy.",
         "description": "Kalshi Research is the research arm of Kalshi. It says it produces and supports data-driven analysis of how prediction markets work, when they are accurate and what they reveal, and collaborates with academics, analysts and institutions. Focus areas are calibration, market microstructure, prediction accuracy against polls and experts, participant heterogeneity, belief updating and real-world impact. Its publications page lists papers such as calibration studies, a study of who trades prediction markets and analyses of the 2026 US midterms. First-party content from Kalshi.",
-        "category": "Information & OSINT",
+        "category": "Data & Analytics",
         "url": "https://kalshi.com/research",
         "xUrl": "https://x.com/KalshiResearch",
         "tags": [
@@ -6749,7 +6749,7 @@
         "slug": "arblense",
         "shortDescription": "Live cross-venue arbitrage scanner for Kalshi, Polymarket and Opinion with Telegram route alerts.",
         "description": "ArbLense scans matched markets on Kalshi, Polymarket and Opinion every 10 seconds and surfaces routes where buying YES on one venue and NO on another costs less than $1. It reads both order books to show available depth, marks routes that stop working, and can push qualifying routes to Telegram. Profit figures are shown before fees and slippage. Users place both orders themselves; ArbLense takes no deposits and needs no wallet connection.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://arblense.com",
         "xUrl": "https://x.com/Arb_Lense",
         "tags": [
@@ -6783,7 +6783,7 @@
         "slug": "ledger-check",
         "shortDescription": "Free browser tool that compares a Polymarket bot's journal with the wallet's history CSV and traces each discrepancy to its source rows.",
         "description": "Ledger Check compares a Polymarket bot's journal with cash flows from the wallet's legacy history CSV and lets developers trace each discrepancy to its source rows. The free browser demo includes a worked example and runs entirely in the browser, so uploaded files stay on the user's device. An optional offline Python CLI, Ledger Check Pro, adds saved field mappings, baseline comparisons and CSV reports.",
-        "category": "Analysis Tools",
+        "category": "Data & Analytics",
         "url": "https://koni20.github.io/ledger-check-demo/",
         "xUrl": "https://koni20.github.io/ledger-check-demo/",
         "tags": [
@@ -6814,7 +6814,7 @@
         "slug": "predictscope",
         "shortDescription": "Free dashboard for Polymarket and Kalshi with AI event research, smart-money tracking, a macro calendar and a globe of markets by location.",
         "description": "PredictScope tracks live odds on Polymarket and Kalshi and adds context for price moves. Its AI event research reviews settlement rules, compares the evidence for each outcome and surfaces related news. A smart-money view follows top Polymarket traders by profit and flags large trades. The macro calendar compares market expectations with forecasts for Fed decisions, inflation and jobs data. An interactive globe shows trending markets by location. Markets can be browsed without an account, and signing in lets users follow events and set probability alerts.",
-        "category": "Market Intelligence",
+        "category": "Data & Analytics",
         "url": "https://predictscope.app/",
         "xUrl": "https://x.com/PredictScopeApp",
         "tags": [
@@ -6882,7 +6882,7 @@
     "slug": "election-betting-odds",
     "shortDescription": "Averages live US election odds from Polymarket, Kalshi, PredictIt, Betfair and Smarkets, with a track record.",
     "description": "Election Betting Odds, run by Maxim Lott and John Stossel, shows live betting odds for US elections such as the 2028 presidential race. For each candidate it lists the bid-ask range and amount bet on each venue and combines them into one average chance, updating every minute. It also publishes charts and a track record of how the odds compared with outcomes. It also covers the Betfair and Smarkets exchanges.",
-    "category": "Analysis Tools",
+    "category": "Data & Analytics",
     "url": "https://electionbettingodds.com",
     "xUrl": "https://electionbettingodds.com",
     "tags": [
@@ -6958,7 +6958,7 @@
     "slug": "dune-prediction-markets",
     "shortDescription": "Dune dashboard comparing prediction market venues by volume, open interest, venue share and top markets.",
     "description": "Dune, an onchain analytics platform, publishes prediction market pages that compare venues by volume, open interest, venue share and the markets drawing the most money, with separate pages for Polymarket, Kalshi and Hyperliquid HIP-4. Volume is measured as notional value, counting every contract at its $1 face value. The underlying curated tables can be queried in the Dune workbench or accessed through its API, MCP server and data shares.",
-    "category": "Market Intelligence",
+    "category": "Data & Analytics",
     "url": "https://dune.com/markets/prediction-markets",
     "xUrl": "https://x.com/Dune",
     "tags": [
@@ -6999,7 +6999,7 @@
     "slug": "octagon-ai",
     "shortDescription": "AI research reports for Kalshi and Polymarket comparing model probabilities with live market prices.",
     "description": "Octagon publishes research reports on Kalshi and Polymarket markets that compare its model probability with the live market price and cite their sources. The site says it covers more than 1,000 active Kalshi and Polymarket markets. It also runs a Trust Index that scores open markets from 0 to 100 and strategy baskets that bundle several Kalshi contracts around one thesis. The research is available through the website, an MCP server, an agents API and a trading CLI. Octagon says it is backed by AI Fund.",
-    "category": "Market Intelligence",
+    "category": "Data & Analytics",
     "url": "https://www.octagonai.co",
     "xUrl": "https://x.com/octagonaico",
     "tags": [
@@ -7040,7 +7040,7 @@
     "slug": "tape-markets",
     "shortDescription": "Institutional Polymarket data and trading terminal with labelled markets and wallets, flow analysis, API and MCP.",
     "description": "TAPE Markets is a data and trading platform for Polymarket aimed at funds, research teams and developers. It labels Polymarket markets and wallets, for example as market makers or high-frequency traders, and shows flow by trader type, order book depth and wallet profiles. The site reports 2.28B Polymarket trades, 3.3M wallets tracked and trade history from November 2022, as of November 2026. Data is available through a JSON API, an MCP server and a Snowflake datashare, and the site offers free public tools such as a leaderboard, whale tracker and wallet tracker.",
-    "category": "Market Intelligence",
+    "category": "Data & Analytics",
     "url": "https://tapemarkets.io",
     "xUrl": "https://x.com/TAPE_Markets",
     "tags": [
@@ -7080,7 +7080,7 @@
     "slug": "polymarketscan",
     "shortDescription": "Free Polymarket analytics dashboard with a market scanner, trader histories and a whale trade feed.",
     "description": "PolymarketScan is a free analytics dashboard for Polymarket. It lists active markets by 24-hour volume, ranks the highest-volume traders with their lifetime profit and loss, and shows recent large trades of $1,000 or more. Wallet pages show a trader's positions and trade history. The site says its data comes from the Polymarket CLOB and the Polygon blockchain.",
-    "category": "Market Intelligence",
+    "category": "Data & Analytics",
     "url": "https://polymarketscan.org",
     "xUrl": "https://x.com/PredictionScan",
     "tags": [
@@ -7116,7 +7116,7 @@
     "slug": "quiver-prediction-market-trades",
     "shortDescription": "Quiver Quantitative feed of large prediction market trades on Polymarket, plus a Kalshi macro odds page.",
     "description": "Quiver Quantitative, an alternative-data site, has a Prediction Market Trades page that lists recent large trades with side, outcome, size, price and estimated amount, sourced from Polymarket. It also has a Kalshi Macro Market Odds page that uses Kalshi markets to show historical and real-time market-based predictions for inflation and the federal funds rate.",
-    "category": "Market Intelligence",
+    "category": "News & Signals",
     "url": "https://www.quiverquant.com/large-trades",
     "xUrl": "https://x.com/QuiverQuant",
     "tags": [
@@ -7152,7 +7152,7 @@
     "slug": "tradytics-probabilities",
     "shortDescription": "Tradytics page comparing prediction market probabilities for index, Fed, CPI and earnings questions.",
     "description": "Tradytics Probabilities is a page on Tradytics, a market data platform, that shows live probabilities for finance questions such as S&P 500 and Nasdaq-100 levels, individual stocks and earnings. It compares prediction market probabilities with options pricing and historical outcomes. The page says it is free for everyone.",
-    "category": "Analysis Tools",
+    "category": "Data & Analytics",
     "url": "https://tradytics.com/probabilities",
     "xUrl": "https://x.com/tradytics",
     "tags": [
@@ -7488,7 +7488,7 @@
     "slug": "brier-fyi",
     "shortDescription": "Scores and compares accuracy of Kalshi, Manifold, Metaculus and Polymarket with Brier scores.",
     "description": "Brier.fyi measures how accurate prediction markets are using the Brier score, calculated from platform API data. It shows scores across platforms and grades Kalshi, Manifold, Metaculus and Polymarket against each other on matched questions by category, rewarding markets that are correct, confident and early. The project began in July 2023 as Calibration City, a calibration plot for Manifold, and launched as Brier.fyi in 2025. It says it received grants from the Manifold Community Fund and EA Community Choice programs.",
-    "category": "Analysis Tools",
+    "category": "Data & Analytics",
     "url": "https://brier.fyi",
     "xUrl": "https://brier.fyi",
     "tags": [
@@ -7527,7 +7527,7 @@
     "slug": "your-prediction-edge",
     "shortDescription": "Odds aggregator for Kalshi, Polymarket, PredictIt, Metaculus and Manifold, with arbitrage flags and whales.",
     "description": "Your Prediction Edge compares odds for the same question across Kalshi, Polymarket, PredictIt, Metaculus and Manifold in one dashboard. It flags price gaps between venues as arbitrage opportunities and includes a whale tracker and portfolio view. The site says it tracks more than 2,500 markets across 11 categories.",
-    "category": "Analysis Tools",
+    "category": "Data & Analytics",
     "url": "https://yourpredictionedge.com",
     "xUrl": "https://x.com/PredictionEdges",
     "tags": [
@@ -7567,7 +7567,7 @@
     "slug": "predictpal",
     "shortDescription": "Side-by-side comparison of how 15 prediction market venues price the same question, with a consensus.",
     "description": "PredictPal is a third-party aggregator of public prediction market data. It shows how different venues price the same question side by side, adds a blended consensus number and AI summaries, and links each market back to its source. Its listed sources are Polymarket, Kalshi, Manifold, PredictIt, Hyperliquid, Myriad, Azuro, Limitless, Futuur, ForecastEx, InsightX, XO Market, Smarkets, SX Bet and Metaculus. It does not offer trading. It is free on the web and iPhone. It also covers the Futuur, ForecastEx, InsightX and Smarkets venues.",
-    "category": "Analysis Tools",
+    "category": "Data & Analytics",
     "url": "https://www.predictpal.app",
     "xUrl": "https://www.predictpal.app",
     "tags": [
@@ -7713,7 +7713,7 @@
     "slug": "btcast",
     "shortDescription": "Live 15-minute Bitcoin Up/Down companion for Kalshi with forward settlement projections, audio callouts, and an ETH direction check.",
     "description": "BTCast is a real-time web companion built specifically for Kalshi's 15-minute Bitcoin Up/Down contracts. Every 15 seconds, it tracks live spot price against the open Kalshi target, projects where the window is likely to settle, compares the forecast against live Kalshi book odds, and plays clear audio alerts when entry, upgrade, caution, or exit signals fire. Includes a display-only 15-minute ETH cross-check and a private member chat on Whop.",
-    "category": "Analysis Tools",
+    "category": "News & Signals",
     "url": "https://btcast.app",
     "xUrl": "https://btcast.app",
     "websiteName": "BTCast",
