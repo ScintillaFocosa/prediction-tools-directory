@@ -7788,5 +7788,50 @@
       "Smart Score (0-100) and Smart Tags",
       "Settled Market Archive"
     ]
+  },
+  {
+    "id": "probcall",
+    "name": "ProbCall",
+    "slug": "probcall",
+    "shortDescription": "Free CALL/SKIP alerts for Polymarket BTC 5-minute Up/Down, on Telegram and TradingView.",
+    "description": "ProbCall posts free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets through a Telegram channel and a free TradingView indicator. Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on a public record at probcall.com/record. Informational only, not financial advice.",
+    "category": "News & Signals",
+    "url": "https://probcall.com/",
+    "xUrl": "https://x.com/ProbCall",
+    "xHandle": "@ProbCall",
+    "websiteName": "ProbCall",
+    "tags": [
+      "Alerts",
+      "Polymarket",
+      "Bitcoin",
+      "Telegram",
+      "TradingView"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free: the Telegram alert channel and the TradingView indicator cost nothing.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web",
+      "Telegram"
+    ],
+    "features": [
+      "Telegram CALL or SKIP alerts",
+      "TradingView indicator",
+      "WIN, LOSS or NO FILL follow-up per CALL",
+      "Public record of every call"
+    ],
+    "links": [
+      {
+        "label": "Public record",
+        "url": "https://probcall.com/record"
+      }
+    ]
   }
 ]
