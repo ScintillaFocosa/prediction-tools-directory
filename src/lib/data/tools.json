@@ -7744,5 +7744,49 @@
       "ETH 15-Minute Cross-Check",
       "Whop Member Chat"
     ]
+  },
+  {
+    "id": "prediction-terminal",
+    "name": "Prediction Terminal",
+    "slug": "prediction-terminal",
+    "shortDescription": "Prediction market analytics covering live odds, volume, depth, trader positions, cost-basis P&L, and Smart Scores across Kalshi, Polymarket, Polymarket US, and Hyperliquid.",
+    "description": "Prediction Terminal is an independent, non-custodial analytics platform aggregating public market and trade data from Kalshi, Polymarket, Polymarket US, and Hyperliquid. It tracks live odds, spreads, 24-hour and total volume, open interest, +2c depth, price history, individual trades, reconstructed trader positions, cost-basis profit and loss, Smart Scores (0-100), and algorithmic smart tags, while keeping settled markets archived with final odds and trade history.",
+    "category": "Data & Analytics",
+    "url": "https://predictionterminal.xyz",
+    "xUrl": "https://x.com/PredictTerminal",
+    "xHandle": "@PredictTerminal",
+    "websiteName": "Prediction Terminal",
+    "tags": [
+      "Analytics",
+      "Kalshi",
+      "Polymarket",
+      "Hyperliquid",
+      "Smart Money",
+      "Trader Tracking"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Terms of Service state there is no charge for the service at this time, while referencing a Pro plan and paid-plan free trials. Source: https://predictionterminal.xyz/terms, checked 2026-12-23.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US",
+      "Hyperliquid"
+    ],
+    "apiAccess": "No public API; Terms of Service prohibit automated data collection or calling its API outside its web pages. Source: https://predictionterminal.xyz/terms, checked 2026-12-23.",
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Live Odds and Spreads",
+      "Volume, Open Interest, and +2c Depth",
+      "Trader Positions and Cost-Basis P&L",
+      "Smart Score (0-100) and Smart Tags",
+      "Settled Market Archive"
+    ]
   }
 ]
